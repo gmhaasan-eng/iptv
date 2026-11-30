@@ -1,8 +1,8 @@
 {
-  "tag": "v2.21",
-  "date": "2026-11-21T14:20:19Z",
-  "url": "https://github.com/gmhaasan-eng/iptv/releases/download/v2.21/GMLTV-2.21.apk",
-  "release": "https://github.com/gmhaasan-eng/iptv/releases/tag/v2.21",
-  "size": 13802255,
-  "notes": "**GMLTV v2.21 — Performance Update**\r\n\r\n- Improved Xtream Codes playlist loading.\r\n- Optimized Live TV, Movies and Series navigation.\r\n- Improved playback diagnostics and stability.\r\n- General performance improvements and bug fixes."
+  "tag": "v2.22",
+  "date": "2026-11-30T17:51:25Z",
+  "url": "https://github.com/gmhaasan-eng/iptv/releases/download/v2.22/GMLTV-2.22.apk",
+  "release": "https://github.com/gmhaasan-eng/iptv/releases/tag/v2.22",
+  "size": 11123612,
+  "notes": "1. Bengali live ticker** — See GMLTV announcements on the Home screen. The entire message now scrolls into view on phones in portrait mode.\r\n2. Full-screen channel filters** — Browse Movie, Sports, News, Entertainment, and Music in the side panel. All stays pinned on the left, and switching filters keeps the current video playing.\r\n3. Improved Live Preview** — On TV, the current channel’s logo, green name, and heart-shaped Favorite button appear below the preview. In phone landscape mode, the channel list and preview sit closer to the top menu.\r\n4. Bengali user guide** — Select **?** next to Settings for instructions on TV remote navigation, mobile playback, playlists, and full-screen controls. Scan the Telegram QR code for help.\r\n5. Settings improvements** — Accidental taps outside Settings keep the menu open. **Check app update** is now available directly from Settings."
 }

@@ -17,7 +17,7 @@ export const en = {
  featureTitle:"What you can do in GMLTV",
  features:[
  ["Live TV","Preview streams and open them in full-screen playback."],
- ["Playlists","Use M3U files and URLs, or connect with supported Xtream Codes and Stalker Portal details."],
+ ["Playlists","Use M3U files and URLs, or connect with your Xtream Codes account."],
  ["Favorites & search","Save channels and find them again with search."],
  ["YouTube","Open supported YouTube links in the app. Optional account access requires your consent."],
  ["TV remote navigation","Use the D-pad, channel controls and on-screen lists on compatible TVs."],
@@ -75,7 +75,7 @@ export const bn = {
  featureTitle:"GMLTV দিয়ে যা করতে পারবেন",
  features:[
  ["লাইভ টিভি","স্ট্রিম প্রিভিউ দেখুন এবং ফুলস্ক্রিনে চালান।"],
- ["প্লেলিস্ট","M3U ফাইল ও URL ব্যবহার করুন, অথবা সমর্থিত Xtream Codes ও Stalker Portal-এর তথ্য দিয়ে সংযোগ করুন।"],
+ ["প্লেলিস্ট","M3U ফাইল ও URL ব্যবহার করুন, অথবা Xtream Codes অ্যাকাউন্ট দিয়ে সংযোগ করুন।"],
  ["ফেভারিট ও সার্চ","পছন্দের চ্যানেল সেভ করুন ও সার্চ করে খুঁজে নিন।"],
  ["YouTube","সমর্থিত YouTube লিংক অ্যাপে খুলুন। অ্যাকাউন্ট সংযোগ ঐচ্ছিক এবং আপনার অনুমতি লাগে।"],
  ["টিভি রিমোট","সামঞ্জস্যপূর্ণ টিভিতে D-pad, চ্যানেল কন্ট্রোল ও অনস্ক্রিন তালিকা ব্যবহার করুন।"],
@@ -113,3 +113,27 @@ export const bn = {
  ],
  copyright:"অনুমোদিত কনটেন্ট ও প্লেলিস্টের জন্য।", updated:"আপডেট · ২৭ নভেম্বর ২০২৬"
 };
+
+en.nav.push("Channels");
+en.descriptions.push("Browse the Bangla, International and Special channel lists by name or category.");
+Object.assign(en,{
+ screens:"GMLTV on phone and TV",
+ screenText:"Open a screenshot to see the app at full size.",
+ screenLabels:["Android TV home and live preview","Android phone in landscape","Android TV full-screen channel filters","Android phone in portrait","Bengali user guide on Android"],
+ catalogLists:["Bangla","International","Special"],
+ browseChannels:"Browse all channels",
+ listLabel:"Channel list", searchLabel:"Search channels", searchPlaceholder:"Name or category",
+ resultLabel:"matching channels", emptyChannels:"No matching channels."
+});
+
+bn.nav.push("চ্যানেল তালিকা");
+bn.descriptions.push("বাংলা, ইন্টারন্যাশনাল ও স্পেশাল তালিকায় নাম বা বিভাগ দিয়ে চ্যানেল খুঁজুন।");
+Object.assign(bn,{
+ screens:"ফোন ও টিভিতে GMLTV",
+ screenText:"বড় করে দেখতে স্ক্রিনশটে চাপুন।",
+ screenLabels:["Android TV-এর Home ও লাইভ প্রিভিউ","ফোনের ল্যান্ডস্কেপ মোড","টিভির ফুলস্ক্রিন চ্যানেল ফিল্টার","ফোনের পোর্ট্রেট মোড","ফোনে বাংলা ব্যবহার নির্দেশিকা"],
+ catalogLists:["বাংলা","ইন্টারন্যাশনাল","স্পেশাল"],
+ browseChannels:"সব চ্যানেল দেখুন",
+ listLabel:"তালিকা", searchLabel:"চ্যানেল খুঁজুন", searchPlaceholder:"চ্যানেলের নাম বা বিভাগ",
+ resultLabel:"টি চ্যানেল পাওয়া গেছে", emptyChannels:"কোনো চ্যানেল পাওয়া যায়নি।"
+});

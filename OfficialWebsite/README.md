@@ -1,6 +1,6 @@
 # GMLTV official website
 
-This folder builds 16 static pages in English and Bangla. The published APK comes from the official GitHub Releases. The site checks GitHub's latest stable release when the Download page loads and keeps the checked-in release snapshot available if GitHub is temporarily unavailable. Publish a stable release with an uploaded GMLTV APK to update the Download page. Update `release.json` when you want the fallback to match the latest release.
+This folder builds 18 static pages in English and Bangla. The channel directory uses the checked-in `channel-catalog.json` snapshot, which contains public channel names and optional category labels. The published APK comes from the official GitHub Releases. The site checks GitHub's latest stable release when the Download page loads and keeps the checked-in release snapshot available if GitHub is temporarily unavailable. Publish a stable release with an uploaded GMLTV APK to update the Download page. Update `release.json` when you want the fallback to match the latest release.
 
 ## Build and validate
 
