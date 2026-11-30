@@ -1,5 +1,173 @@
 {
   "channels": [
+     {
+      "id": "international-001",
+      "name": "Zee Cinema",
+      "url": "https://j6nfugukcl.gpcdn.net/tile_5/360p.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-002",
+      "name": "Zing",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m_480/index.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-003",
+      "name": "Sony SAB",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y_720/index.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-004",
+      "name": "Sony SET Max",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-005",
+      "name": "Shemaroo Josh",
+      "url": "https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-006",
+      "name": "Disney Junior",
+      "url": "http://190.93.224.42/DISNEY-JR/tracks-v1a1/mono.ts.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-007",
+      "name": "Star Sports Hindi",
+      "url": "https://starsportshindiii.pages.dev/720p.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-008",
+      "name": "Travelxp",
+      "url": "https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-009",
+      "name": "Madani Channel",
+      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/3.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-010",
+      "name": "Joo Music",
+      "url": "https://livecdn.live247stream.com/joomusic/tv/joomusic/stream/chunks.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-011",
+      "name": "DW",
+      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-012",
+      "name": "TV One UK",
+      "url": "https://app.ncare.live/live-orgin/tvoneuksni.stream/playlist.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-013",
+      "name": "Zee Anmol Cinema",
+      "url": "http://103.175.73.12:8080/live/271/271_0.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-014",
+      "name": "Colors",
+      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-015",
+      "name": "Colors Cineplex",
+      "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b696000.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-016",
+      "name": "Dhoom Music",
+      "url": "https://cdn.pishow.tv/ott/live/1456/1456_0.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-017",
+      "name": "Movies Now",
+      "url": "http://27.124.71.27/Movies_Now/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-018",
+      "name": "Sony Ten 3 HD",
+      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-019",
+      "name": "ZB Catun",
+      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-020",
+      "name": "ZB Cinema",
+      "url": "https://server.zillarbarta.com/ZBCINEMA/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
+    {
+      "id": "international-021",
+      "name": "Zoom",
+      "url": "https://d2esfk1pb9cdob.cloudfront.net/chunklist_0.m3u8",
+      "logo": "",
+      "category": "International",
+      "type": "hls"
+    },
     {
       "name": "Unknown Channel 01",
       "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts",
