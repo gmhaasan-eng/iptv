@@ -117,6 +117,15 @@ export const bn = {
 en.nav.push("Channels");
 en.descriptions.push("Browse the Bangla, International and Special channel lists by name or category.");
 Object.assign(en,{
+ manualTitle:"GMLTV IPTV User Guide",
+ manual:[
+  ["Home and TV remote","Use the D-pad to move focus and OK to select. In the channel list, hold OK on a channel to open its options. Search by name, or use All, Favorite, Bangla, International and Special to browse. Open the in-app guide with ? next to Settings."],
+  ["Phone and full-screen controls","Tap a channel to start Live Preview, then tap the preview or Fullscreen to expand it. Tap the video to show the controls. On TV, press OK for controls or Left for the channel list when the controls are hidden. Use List to open full-screen filters such as All, Movie, Sports, News, Entertainment and Music."],
+  ["Favorites and playlists","Use Favorite in the full-screen controls to save a channel. Open Settings to add an M3U link or file, or an Xtream Codes account. In builds with My Playlist, choose Settings → Manage playlists → Select a playlist. Its live channels also appear in All."],
+  ["Controls in newer builds","Where available, Sort by changes the channel order, and a green dot means the app has detected an active stream. A missing dot can mean the check is still running. Open the full-screen player’s More → Sound equalizer to adjust audio. On TV, Back from Home can open an exit confirmation."],
+  ["File Manager in newer builds","Open File Manager → Local Storage for device files, or Network for FTP, FTPS or SFTP. Hold OK on TV or touch and hold on mobile to see the available actions. Choose Copy, navigate to the destination, then select Paste here. Use View or Sort by to change the file list."],
+  ["Updates and troubleshooting","When IPTV requires an update, follow the in-app update screen. For a manual installation, get the IPTV APK from the Download page. If a channel stops, try another channel and check the connection, then refresh the playlist if needed."]
+ ],
  screens:"GMLTV on phone and TV",
  screenText:"Open a screenshot to see the app at full size.",
  screenLabels:["Android TV home and live preview","Android phone in landscape","Android TV full-screen channel filters","Android phone in portrait","Bengali user guide on Android"],
@@ -129,6 +138,15 @@ Object.assign(en,{
 bn.nav.push("চ্যানেল তালিকা");
 bn.descriptions.push("বাংলা, ইন্টারন্যাশনাল ও স্পেশাল তালিকায় নাম বা বিভাগ দিয়ে চ্যানেল খুঁজুন।");
 Object.assign(bn,{
+ manualTitle:"GMLTV IPTV ব্যবহার নির্দেশিকা",
+ manual:[
+  ["Home ও টিভি রিমোট","তীর বোতামে ফোকাস সরান, OK দিয়ে নির্বাচন করুন। চ্যানেল তালিকায় OK চেপে ধরে অপশন খুলুন। নাম দিয়ে খুঁজুন বা All, Favorite, Bangla, International ও Special থেকে তালিকা বাছুন। অ্যাপের নির্দেশিকা খুলতে Settings-এর পাশের ? চাপুন।"],
+  ["মোবাইল ও ফুলস্ক্রিন","চ্যানেলে ট্যাপ করলে Live Preview চালু হয়। প্রিভিউ বা Fullscreen চাপলে বড় পর্দায় খুলবে। ফোনে ভিডিওতে ট্যাপ করে নিয়ন্ত্রণ দেখুন। টিভিতে নিয়ন্ত্রণ লুকানো থাকলে OK দিয়ে নিয়ন্ত্রণ বা বাঁ তীর দিয়ে তালিকা খুলুন। List-এ All, Movie, Sports, News, Entertainment ও Music-এর মতো ফিল্টার পাবেন।"],
+  ["Favorite ও প্লেলিস্ট","ফুলস্ক্রিনে Favorite দিয়ে চ্যানেল সেভ করুন। Settings থেকে M3U লিংক বা ফাইল, অথবা Xtream Codes অ্যাকাউন্ট যোগ করুন। যেসব বিল্ডে My Playlist আছে, সেখানে Settings → Manage playlists → Select a playlist থেকে তালিকা বাছুন। নির্বাচিত তালিকার লাইভ চ্যানেল All-এও দেখা যায়।"],
+  ["নতুন বিল্ডের চ্যানেল ও সাউন্ড নিয়ন্ত্রণ","Sort by থাকলে চ্যানেলের ক্রম বদলাতে পারবেন। সবুজ ডট মানে স্ট্রিমটি সচল বলে অ্যাপ শনাক্ত করেছে। যাচাই চললে ডট আসতে সময় লাগতে পারে। শব্দ বদলাতে ফুলস্ক্রিনের More → Sound equalizer খুলুন। টিভিতে Home থেকে Back চাপলে বের হওয়ার কনফার্মেশন আসতে পারে।"],
+  ["নতুন বিল্ডের File Manager","ডিভাইসের ফাইলের জন্য File Manager → Local Storage খুলুন। FTP, FTPS বা SFTP সংযোগের জন্য Network খুলুন। ফোনে চেপে ধরুন বা টিভিতে OK চেপে ধরে ফাইলের অপশন দেখুন। Copy বেছে গন্তব্য ফোল্ডারে Paste here চাপুন। View ও Sort by দিয়ে তালিকা সাজান।"],
+  ["আপডেট ও সমস্যা সমাধান","বাধ্যতামূলক IPTV আপডেট এলে অ্যাপের নির্দেশনা অনুসরণ করুন। হাতে ইনস্টল করতে Download পেজ থেকে IPTV APK নিন। কোনো চ্যানেল থেমে গেলে অন্য চ্যানেল চালিয়ে দেখুন, ইন্টারনেট পরীক্ষা করুন এবং প্রয়োজনে প্লেলিস্ট রিফ্রেশ করুন।"]
+ ],
  screens:"ফোন ও টিভিতে GMLTV",
  screenText:"বড় করে দেখতে স্ক্রিনশটে চাপুন।",
  screenLabels:["Android TV-এর Home ও লাইভ প্রিভিউ","ফোনের ল্যান্ডস্কেপ মোড","টিভির ফুলস্ক্রিন চ্যানেল ফিল্টার","ফোনের পোর্ট্রেট মোড","ফোনে বাংলা ব্যবহার নির্দেশিকা"],
