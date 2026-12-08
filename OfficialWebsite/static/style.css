@@ -95,6 +95,9 @@ summary{cursor:pointer;font-weight:720}
 .gallery-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:1.25rem;align-items:start}
 .gallery-wide,.gallery-phones{display:grid;gap:1rem;align-items:start}
 .gallery-phones{grid-template-columns:repeat(2,minmax(0,1fr))}
+.browser-gallery{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,15rem);gap:1rem;align-items:start}
+.browser-features{padding-inline-start:1.5rem}
+@media(max-width:650px){.browser-gallery{grid-template-columns:1fr}.browser-gallery figure:last-child{max-width:15rem;margin-inline:auto}}
 .catalog-controls{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:.9rem;max-width:48rem}
 .catalog-controls label{display:grid;gap:.35rem;color:var(--text);font-weight:650}
 .catalog-controls input,.catalog-controls select{min-width:0;width:100%;min-height:48px;background:var(--panel);border:1px solid #425978;border-radius:.6rem;color:var(--text);padding:.55rem .8rem;font:inherit}

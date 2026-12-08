@@ -5,6 +5,10 @@ const root = new URL("./", import.meta.url);
 const out = new URL("dist/", root);
 const origin = (process.env.SITE_URL || "https://gmltv.pages.dev").replace(/\/$/, "");
 const github = "https://github.com/gmhaasan-eng/iptv";
+const browserVersion = "1.3";
+const browserTag = "browser-v" + browserVersion;
+const browserApk = github + "/releases/download/" + browserTag + "/GMLTV-Browser-" + browserVersion + ".apk";
+const browserRelease = github + "/releases/tag/" + browserTag;
 const telegram = "https://t.me/LIVEGMLTV";
 const email = "gmltvapp@gmail.com";
 const release = JSON.parse((await readFile(new URL("release.json", root), "utf8")).replace(/^\uFEFF/, ""));
@@ -15,8 +19,23 @@ const esc = value => String(value ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;",
 const button = (url, text, secondary=false) => '<a class="button'+(secondary?" secondary":"")+'" href="'+esc(url)+'">'+esc(text)+'</a>';
 const article = ([title,body]) => '<section class="article"><h2>'+esc(title)+'</h2><p>'+esc(body)+'</p></section>';
 const icons = ["▣","☷","☆","▷","⌘","▤"];
-const screen = (file, caption, width, height, eager=false) =>
- '<figure class="app-shot"><a href="/assets/screens/'+file+'.jpg" aria-label="'+esc(caption)+'"><img src="/assets/screens/'+file+'.jpg" alt="'+esc(caption)+'" width="'+width+'" height="'+height+'"'+(eager?' fetchpriority="high"':' loading="lazy"')+' decoding="async"></a><figcaption>'+esc(caption)+'</figcaption></figure>';
+const screen = (file, caption, width, height, eager=false, format="jpg") =>
+ '<figure class="app-shot"><a href="/assets/screens/'+file+'.'+format+'" aria-label="'+esc(caption)+'"><img src="/assets/screens/'+file+'.'+format+'" alt="'+esc(caption)+'" width="'+width+'" height="'+height+'"'+(eager?' fetchpriority="high"':' loading="lazy"')+' decoding="async"></a><figcaption>'+esc(caption)+'</figcaption></figure>';
+function browserSection(lang, detailed=false) {
+ const bangla=lang==="bn";
+ const name="GMLTV Browser "+browserVersion;
+ const intro=bangla?"Android TV রিমোট ও Android ফোনের টাচ দিয়ে ওয়েব ব্রাউজ করুন।":"Browse the web with an Android TV remote or the touchscreen on your Android phone.";
+ const features=bangla
+  ? ["TV রিমোট নেভিগেশন ও অন-স্ক্রিন কার্সর", "YouTube TV ও YouTube Web শর্টকাট", "বুকমার্ক, Reader Mode ও Save as PDF", "ডাউনলোড ম্যানেজার, ডেস্কটপ মোড ও WireGuard VPN প্রোফাইল", "Home-এ লাইভ নোটিশ, Quick links ও ১২ ঘণ্টার ঘড়ি"]
+  : ["TV remote navigation and on-screen cursor", "YouTube TV and YouTube Web shortcuts", "Bookmarks, Reader Mode and Save as PDF", "Download manager, desktop mode and WireGuard VPN profiles", "Live Home notices, quick links and a 12-hour clock"];
+ const actions=button(browserApk,bangla?"Browser APK ডাউনলোড":"Download Browser APK")
+  +button(detailed?browserRelease:paths(lang,1)+"#browser",detailed?(bangla?"GitHub রিলিজ":"GitHub release"):(bangla?"স্ক্রিনশট ও ফিচার":"Screenshots and features"),true);
+ return '<section id="browser" class="home-section"><div class="card"><h2>'+name+'</h2><p>'+esc(intro)+'</p><div class="actions">'+actions+'</div></div>'
+  +(detailed?'<ul class="browser-features">'+features.map(feature=>'<li>'+esc(feature)+'</li>').join("")+'</ul><div class="browser-gallery">'
+   +screen("browser-tv",bangla?"TV ইমুলেটরে Browser Home":"Browser Home on the Android TV emulator",1280,720,false,"png")
+   +screen("browser-phone",bangla?"Samsung ফোনে Browser Home":"Browser Home on a Samsung phone",1080,2340,false,"png")
+   +'</div>':'')+'</section>';
+}
 function channelGroups(t, lang) {
  const format=new Intl.NumberFormat(lang==="bn"?"bn-BD":"en");
  return Object.entries(catalog).map(([key,channels],i)=>({key,channels,label:t.catalogLists[i],count:format.format(channels.length)}));
@@ -37,13 +56,14 @@ function content(t, lang, index) {
  if(index===0){
   const groups=channelGroups(t,lang);
   return '<section class="hero showcase-hero"><div class="hero-text"><p class="platform">Android TV <span></span> Android Mobile</p><h1>'+esc(t.hero)+'</h1><p class="lead">'+esc(t.lead)+'</p><div class="actions">'+button(p(1),t.cta)+button(p(8),t.nav[8],true)+'</div></div><div class="hero-screen">'+screen("tv-home",t.screenLabels[0],1920,1080,true)+'</div></section>'
+   +browserSection(lang)
    +'<section class="home-section channel-overview"><div class="section-head"><div><h2>'+esc(t.nav[8])+'</h2><p>'+esc(t.descriptions[8])+'</p></div><a href="'+p(8)+'">'+esc(t.browseChannels)+'</a></div><div class="channel-collections">'+groups.map(({key,label,count,channels})=>'<a class="collection card" href="'+p(8)+'?list='+key+'"><strong>'+esc(label)+'</strong><span class="collection-count">'+esc(count)+'</span><p>'+channels.slice(0,3).map(c=>esc(c.name)).join(' · ')+'</p></a>').join("")+'</div></section>'
    +'<section class="home-section screenshots"><div class="section-head"><div><h2>'+esc(t.screens)+'</h2><p>'+esc(t.screenText)+'</p></div></div><div class="gallery-grid"><div class="gallery-wide">'+screen("phone-landscape",t.screenLabels[1],2340,1080)+screen("tv-filters",t.screenLabels[2],1920,1080)+'</div><div class="gallery-phones">'+screen("phone-portrait",t.screenLabels[3],1080,2340)+screen("phone-guide",t.screenLabels[4],1080,2340)+'</div></div></section>'
    +'<section class="home-section"><div class="section-head"><h2>'+esc(t.featureTitle)+'</h2><a href="'+p(2)+'">'+esc(t.nav[2])+'</a></div>'+featureGrid(t,3)+'<div class="actions">'+button(p(3),t.guide,true)+'</div></section>';
  }
  if(index===1){
   const date=new Intl.DateTimeFormat(lang==="bn"?"bn-BD":"en-GB",{dateStyle:"long",timeZone:"Asia/Dhaka"}).format(new Date(release.date));
-  return title+'<section class="release-panel"><div><p class="platform">'+esc(t.latest)+'</p><h2 id="release-version">'+esc(release.tag)+'</h2><p class="release-meta"><time id="release-date" datetime="'+esc(release.date)+'">'+date+'</time><span id="release-size">'+(release.size/1048576).toFixed(1)+' MB</span></p></div><div class="actions"><a class="button" id="release-apk" href="'+esc(release.url)+'">'+esc(t.download)+'</a>'+button(github+"/releases",t.releases,true)+'</div></section><section class="article"><h2>'+esc(t.releaseNotes)+'</h2><pre id="release-notes">'+esc(release.notes?.trim()||"")+'</pre><p><a id="release-page" href="'+esc(release.release)+'">GitHub Release</a></p></section><section class="article"><p>'+esc(t.requirements)+'</p><p>'+esc(t.downloadInfo)+'</p>'+button(p(3),t.guide,true)+'</section><script src="/release.js" defer></script>';
+  return title+'<section class="release-panel"><div><p class="platform">'+esc(t.latest)+'</p><h2 id="release-version">'+esc(release.tag)+'</h2><p class="release-meta"><time id="release-date" datetime="'+esc(release.date)+'">'+date+'</time><span id="release-size">'+(release.size/1048576).toFixed(1)+' MB</span></p></div><div class="actions"><a class="button" id="release-apk" href="'+esc(release.url)+'">'+esc(t.download)+'</a>'+button(github+"/releases",t.releases,true)+'</div></section>'+browserSection(lang,true)+'<section class="article"><h2>'+esc(t.releaseNotes)+'</h2><pre id="release-notes">'+esc(release.notes?.trim()||"")+'</pre><p><a id="release-page" href="'+esc(release.release)+'">GitHub Release</a></p></section><section class="article"><p>'+esc(t.requirements)+'</p><p>'+esc(t.downloadInfo)+'</p>'+button(p(3),t.guide,true)+'</section><script src="/release.js" defer></script>';
  }
  if(index===2)return title+featureGrid(t)+'<div class="actions below">'+button(p(1),t.cta)+'</div>';
  if(index===3)return title+'<div class="install-grid">'+t.install.map(([name,steps])=>'<section class="card"><h2>'+esc(name)+'</h2><ol>'+steps.map(step=>'<li>'+esc(step)+'</li>').join("")+'</ol></section>').join("")+'</div><p class="note">'+esc(t.installTip)+'</p><div class="actions">'+button(p(1),t.cta)+'</div>';
