@@ -527,7 +527,98 @@
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/tracks-v1a1/mono.m3u8",
       "logo": "",
       "enabled": true
+    }.
+     {
+      "name": "ATN Bangla (720p)",
+      "logo": "https://i.imgur.com/K1HmMRz.png",
+      "category": "General",
+      "enabled": true,
+      "url": "http://tvsen5.aynascope.net/atnbangla/index.m3u8"
+    },
+    {
+      "name": "ATN Bangla UK (576p)",
+      "logo": "https://i.imgur.com/vFpjggf.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
+    },
+    {
+      "name": "Bangla Vision (720p)",
+      "logo": "https://i.imgur.com/nCWgp38.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://tvsen5.aynaott.com/banglavision/index.m3u8"
+    },
+    {
+      "name": "Boishakhi TV",
+      "logo": "https://i.imgur.com/gxL05Y4.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
+    },
+    {
+      "name": "DD Bangla (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540",
+      "category": "General",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/37/master.m3u8"
+    },
+    {
+      "name": "Gazi TV (1080p)",
+      "logo": "https://i.imgur.com/2Lzhiq6.png",
+      "category": "General",
+      "enabled": true,
+      "url": "http://tvn1.chowdhury-shaheb.com/gazitv/index.m3u8"
+    },
+    {
+      "name": "KTV Bangla (1080p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://stream.ottlive.co.in/ktvbangla/index.m3u8"
+    },
+    {
+      "name": "My TV (Bangladesh) (480p)",
+      "logo": "https://i.imgur.com/475qK5T.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
+    },
+    {
+      "name": "Nexus TV (576p)",
+      "logo": "https://i.imgur.com/XcJZKg4.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://tvsen6.aynaott.com/Epm7WrFa/index.m3u8"
+    },
+    {
+      "name": "NTV (Bangladesh) (720p)",
+      "logo": "https://i.imgur.com/l75bDTx.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://tvsen5.aynaott.com/xV4jEKf3D9zc/index.m3u8"
+    },
+    {
+      "name": "Rajdhani TV (1080p)",
+      "logo": "https://i.imgur.com/MBm2gPz.jpeg",
+      "category": "General",
+      "enabled": true,
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+    },
+    {
+      "name": "RTV (Bangladesh) (720p)",
+      "logo": "https://i.imgur.com/yu8ugqt.png",
+      "category": "General",
+      "enabled": true,
+      "url": "http://tvsen5.aynascope.net/RtvHD/index.m3u8"
+    },
+    {
+      "name": "Vokta TV (720p)",
+      "logo": "https://i.imgur.com/szAGBCU.png",
+      "category": "General",
+      "enabled": true,
+      "url": "https://vokta.raytahost.com/live/voktatv/index.m3u8"
     }
   ]
 }
-      
+
