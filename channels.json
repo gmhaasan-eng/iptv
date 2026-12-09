@@ -618,6 +618,300 @@
       "category": "General",
       "enabled": true,
       "url": "https://vokta.raytahost.com/live/voktatv/index.m3u8"
+    },
+     {
+      "name": "ATN Bangla UK (576p)",
+      "category": "General",
+      "logo": "https://i.imgur.com/vFpjggf.png",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
+    },
+    {
+      "name": "Boishakhi TV",
+      "category": "General",
+      "logo": "https://i.imgur.com/gxL05Y4.png",
+      "enabled": true,
+      "url": "https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8"
+    },
+    {
+      "name": "DD Bangla (576p)",
+      "category": "General",
+      "logo": "https://dtil.tmsimg.com/assets/s142778_ld_h15_aa.png?lock=720x540",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/37/master.m3u8"
+    },
+    {
+      "name": "Deshi TV (720p)",
+      "category": "General",
+      "logo": "https://i.imgur.com/PzqzgMm.png",
+      "enabled": true,
+      "url": "https://deshitv.deshitv24.net/live/myStream/playlist.m3u8"
+    },
+    {
+      "name": "KTV Bangla (1080p)",
+      "category": "General",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/channel/2f8e3b371c660faa2f43a7f0942948a4.png",
+      "enabled": true,
+      "url": "https://stream.ottlive.co.in/ktvbangla/index.m3u8"
+    },
+    {
+      "name": "My TV (Bangladesh) (480p)",
+      "category": "General",
+      "logo": "https://i.imgur.com/475qK5T.png",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/mytv-up-off.stream/live-orgin/mytv-up-off.stream/playlist.m3u8"
+    },
+    {
+      "name": "Rajdhani TV (1080p)",
+      "category": "General",
+      "logo": "https://i.imgur.com/MBm2gPz.jpeg",
+      "enabled": true,
+      "url": "https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8"
+    },
+    {
+      "name": "Jalsha Movies (1080p)",
+      "category": "Movies",
+      "logo": "https://i.imgur.com/25eWjX2.png",
+      "enabled": true,
+      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "Movie Bangla",
+      "category": "Movies",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681",
+      "enabled": true,
+      "url": "http://alvetv.com/moviebanglatv/8080/index.m3u8"
+    },
+    {
+      "name": "Sonar Bangla (360p)",
+      "category": "Movies",
+      "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
+      "enabled": true,
+      "url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "name": "Tolly TV (1080p)",
+      "category": "Movies",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png",
+      "enabled": true,
+      "url": "https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8"
+    },
+    {
+      "name": "Orange Bangla TV (720p)",
+      "category": "Music",
+      "logo": "https://i.imgur.com/wjSaHj5.png",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/1499/master.m3u8"
+    },
+    {
+      "name": "Sangeet Bangla (720p)",
+      "category": "Music",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Sangeet%20Bangla.png",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/1143/master.m3u8"
+    },
+    {
+      "name": "Ekushey TV",
+      "category": "Akash Go",
+      "logo": "https://s4.gifyu.com/images/image534fa27d7683f33d.png",
+      "enabled": true,
+      "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8"
+    },
+    {
+      "name": "Deshe Bideshe",
+      "category": "BANGLA",
+      "logo": "https://pbs.twimg.com/profile_images/739539785304281088/zMwNO936_400x400.jpg",
+      "enabled": true,
+      "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8"
+    },
+    {
+      "name": "NTV",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/1a619c9b917eb35898020cd323e415a7",
+      "enabled": true,
+      "url": "https://tvsen5.aynaott.com/JHPxHAWonztVucyc4GzF/index.m3u8?e=1784102559&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d26add1c49d848c9199b708427134979"
+    },
+    {
+      "name": "Deepto TV",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/76717b7a598a30815a1bdb16ecd3af6c",
+      "enabled": true,
+      "url": "https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41"
+    },
+    {
+      "name": "Duronto TV",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b",
+      "enabled": true,
+      "url": "https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip"
+    },
+    {
+      "name": "MADANI TV",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/813fca9bc7df9a4810efe2eb87c57039",
+      "enabled": true,
+      "url": "https://tvsen7.aynaott.com/MadaniTV/index.m3u8?e=1784102568&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=53ed67e964fe885411421a49f01856fb"
+    },
+    {
+      "name": "Drama 24",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/08773290bf83a917aebc07810f12ed49",
+      "enabled": true,
+      "url": "https://vods2.aynaott.com/gseriesDrama/index.m3u8"
+    },
+    {
+      "name": "Channel S",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/342b1a51814ed9946fe36ac4999d82a2",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/chsukoff.stream/playlist.m3u8"
+    },
+    {
+      "name": "Thikana",
+      "category": "Bangla",
+      "logo": "https://s3.aynaott.com/storage/6d1aaa03b84a69992940873fc11af8fc",
+      "enabled": true,
+      "url": "https://5dd3981940faa.streamlock.net:443/thikanatv/thikanatv/playlist.m3u8"
+    },
+    {
+      "name": "Khushboo",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/d90eb718a6674494d2dac28e1d96bf44",
+      "enabled": true,
+      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8?e=1784102631&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=98108f8c82a0dc91e30e52fe77713a09"
+    },
+    {
+      "name": "TV9 Bangla",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c",
+      "enabled": true,
+      "url": "https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8"
+    },
+    {
+      "name": "kolkata TV",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/c355110e9cbebd89649a95f0f0fd77da",
+      "enabled": true,
+      "url": "https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9"
+    },
+    {
+      "name": "R Plus",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1",
+      "enabled": true,
+      "url": "https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8"
+    },
+    {
+      "name": "Rongeen TV",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/296b530024a470f52313692636810e04",
+      "enabled": true,
+      "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8"
+    },
+    {
+      "name": "DD Bangla",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/e5117c508d18adf0a3f2475eb1fd5a9d",
+      "enabled": true,
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/7ff57cc9046b4c188b51a0d506f36e7f/index_3.m3u8"
+    },
+    {
+      "name": "Enter 10 Bangla",
+      "category": "Indian Bangla",
+      "logo": "https://s3.aynaott.com/storage/2b00567c538d392c8050124f0064c4a1",
+      "enabled": true,
+      "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8"
+    },
+    {
+      "name": "Rajdhani TV (1080p)",
+      "category": "Unknown",
+      "logo": "",
+      "enabled": true,
+      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8"
+    },
+    {
+      "name": "Sananda TV",
+      "category": "Indian Bangla",
+      "logo": "",
+      "enabled": true,
+      "url": "http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "Rongeen TV",
+      "category": "Kids",
+      "logo": "",
+      "enabled": true,
+      "url": "https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "Enterr 10 Bangla (720p)",
+      "logo": "",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://amg01448-samsungin-enterr10bangla-samsungin-ad-gg.amagi.tv/playlist/amg01448-samsungin-enterr10bangla-samsungin/playlist.m3u8"
+    },
+    {
+      "name": "Gazi TV",
+      "logo": "https://i.imgur.com/2Lzhiq6.png",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
+    },
+    {
+      "name": "Zee Bangla HD (720p)",
+      "logo": "",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/in/YuppTV/ZeeBanglaHD.m3u8"
+    },
+    {
+      "name": "Channel S",
+      "logo": "https://www.channels.com.bd/storage/project_files/logo/2024-05-14a_n17156821814310.png",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/channels.stream/live-orgin/channels.stream/playlist.m3u8"
+    },
+    {
+      "name": "Ananda TV",
+      "logo": "https://i.imgur.com/jkbo7Qe.png",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/anandatv.stream/live-orgin/anandatv.stream/playlist.m3u8"
+    },
+    {
+      "name": "Kolkata TV (1080p)",
+      "logo": "",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://cdn.ottlive.co.in/kolkatatv/index.m3u8"
+    },
+    {
+      "name": "News Live Bangla (576p)",
+      "logo": "",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/10003/master.m3u8"
+    },
+    {
+      "name": "News 21 Bangla TV",
+      "logo": "",
+      "category": "Special",
+      "enabled": true,
+      "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8"
+    },
+    {
+      "name": "News 21 Bangla TV",
+      "logo": "",
+      "category": "Special",
+      "enabled": true,
+      "url": "http://103.190.133.68:1935/news21live/live/chunklist_w1886489500.m3u8"
+    },
+    {
+      "name": "NAN TV",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2019/11/NAN-TV-Logo-02.png",
+      "category": "Special",
+      "enabled": true,
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/nantv.stream/live-orgin/nantv.stream/playlist.m3u8"
     }
   ]
 }
