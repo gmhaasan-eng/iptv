@@ -1749,7 +1749,309 @@
       "category": "English Music",
       "enabled": true,
       "url": "https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8"
+    },
+     {
+      "name": "WOW Kidz (720p)",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yupptvnew/content/common/channel/logos/mjvezt.png",
+      "category": "Hindi Kids",
+      "enabled": true,
+      "url": "https://yuppparoriglin.akamaized.net/181224/smil:wowkidzhindi.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+    },
+    {
+      "name": "3ABN Kids (720p)",
+      "logo": "https://i.imgur.com/z3npqO1.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8"
+    },
+    {
+      "name": "ABC Entertains (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/3/35/ABC_Entertains_logo.svg/960px-ABC_Entertains_logo.svg.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://c.mjh.nz/abc-me.m3u8"
+    },
+    {
+      "name": "ABC Kids",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/2/29/ABC_Kids_%282020%29.svg/revision/latest/scale-to-width-down/512",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://c.mjh.nz/abc-kids.m3u8"
+    },
+    {
+      "name": "Baby Shark TV (1080p)",
+      "logo": "https://i.imgur.com/SbBKr8L.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://newidco-babysharktv-1-us.roku.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "BabyFirst (720p)",
+      "logo": "https://i.imgur.com/WxLHBwu.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8"
+    },
+    {
+      "name": "Boomerang (United States) (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_logo.svg/960px-Boomerang_2014_logo.svg.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8"
+    },
+    {
+      "name": "Botflix Kids (1080p)",
+      "logo": "https://botflixkids.com/assets/img/bk-badge-160.webp",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://hls.botflix.tv/kids/index.m3u8"
+    },
+    {
+      "name": "Brat TV (1080p)",
+      "logo": "https://i.imgur.com/Kkcp9Bk.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8"
+    },
+    {
+      "name": "Camp Spoopy (576p)",
+      "logo": "https://img2.static-ottera.com/prod/tg/linear_channel/logo/640x360/camp-spoopy-2021_1920-x-1080_option-5.jpg",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=269"
+    },
+    {
+      "name": "Cartoon Cartoons (720p)",
+      "logo": "https://cartooncartoons.thatsoretro.com/logo",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://cartooncartoons.thatsoretro.com/hls/stream.m3u8"
+    },
+    {
+      "name": "Cartoon Network (United States) West (1080p) [Geo-blocked]",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "http://212.5.144.156:8080/cartoon/index.m3u8"
+    },
+    {
+      "name": "Disney Channel (United States) (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "http://4.30.180.36:8420/disneychannel/index.m3u8?token=test"
+    },
+    {
+      "name": "Giggle Mug (576p)",
+      "logo": "https://i.imgur.com/NbNHJXo.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8"
+    },
+    {
+      "name": "HappyKids (1080p)",
+      "logo": "https://i.imgur.com/cPrUCFw.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://dil9xdvretp0f.cloudfront.net/index.m3u8"
+    },
+    {
+      "name": "Kartoon Channel! (1080p)",
+      "logo": "https://i.imgur.com/1luzP3T.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://lightning-fnf-samsungaus.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "KidsFlix (1080p) [Not 24/7]",
+      "logo": "https://i.imgur.com/4Pn0ADQ.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50"
+    },
+    {
+      "name": "Knowledge Network (720p) [Geo-blocked]",
+      "logo": "https://i.imgur.com/VfofmZZ.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://d1wal6k3d7ssin.cloudfront.net/out/v1/ea91db0906c847a4931b46a9ec36e77b/index.m3u8"
+    },
+    {
+      "name": "Lego Channel (1080p)",
+      "logo": "https://i.imgur.com/xePwW13.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://dltiqboxjw21d.cloudfront.net/index.m3u8"
+    },
+    {
+      "name": "MeTV Toons",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/MeTV_Toons.png/250px-MeTV_Toons.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8"
+    },
+    {
+      "name": "Moonbug Kids (1080p)",
+      "logo": "https://i.imgur.com/vZHtxQb.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://moonbug-rokuus.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "Nick Jr Club [Geo-blocked]",
+      "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://i.mjh.nz/.r/10-nick-jr.m3u8"
+    },
+    {
+      "name": "Nick Jr. (United States) (720p)",
+      "logo": "https://i.imgur.com/KT4tdQs.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "http://212.5.144.156:8080/nickjr/index.m3u8"
+    },
+    {
+      "name": "NickToons 90s [Geo-blocked]",
+      "logo": "https://images.pluto.tv/channels/64805525536e0c0008a19ca8/colorLogoPNG.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://i.mjh.nz/.r/10-nicktoons-90s.m3u8"
+    },
+    {
+      "name": "NickToons [Geo-blocked]",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/1920px-Nicktoons_Logo_2023.svg.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://i.mjh.nz/.r/10-nicktoons.m3u8"
+    },
+    {
+      "name": "Nicktoons (United States) (720p)",
+      "logo": "https://images.pluto.tv/channels/654ca7f92c1d3300086b608c/colorLogoPNG_1751457678592.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "http://41.205.93.154/NICKTOONS/index.m3u8"
+    },
+    {
+      "name": "Ninja Kidz TV (1080p)",
+      "logo": "https://i.imgur.com/7EngqUi.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://playworksdigital-ninjakidztv-1-us.vizio.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "PBS Kids (720p)",
+      "logo": "https://i.imgur.com/fg8c9WK.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8"
+    },
+    {
+      "name": "PBS Kids Alaska (1080p)",
+      "logo": "https://i.imgur.com/ambc9le.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://livestream.pbskids.org/out/v1/94b88ad58fc14f84a9382341f1c00b82/akst.m3u8"
+    },
+    {
+      "name": "PBS Kids Eastern/Central (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8"
+    },
+    {
+      "name": "PBS Kids Hawaii (720p)",
+      "logo": "https://i.imgur.com/ambc9le.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8"
+    },
+    {
+      "name": "PBS Kids Mountain (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://livestream.pbskids.org/out/v1/3fe3030a2c8045a3932f4289d9eba3e6/mst.m3u8"
+    },
+    {
+      "name": "PBS Kids Pacific (1080p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e3/PBS_Kids_logo_%282022%29.svg",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://livestream.pbskids.org/out/v1/11f2e6b73eaa4887b3746cb863960e79/pst.m3u8"
+    },
+    {
+      "name": "pocket.watch (1080p)",
+      "logo": "https://i.imgur.com/T0V90Lz.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://dl74gpgmnb7i8.cloudfront.net/pocketwatch_GameOn.m3u8"
+    },
+    {
+      "name": "Ryan and Friends (1080p)",
+      "logo": "https://i.imgur.com/jcIprmt.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://ryanandfriends-samsungau.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "Skwad Play (1080p)",
+      "logo": "https://i.imgur.com/cP56PrG.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=71"
+    },
+    {
+      "name": "Smurf TV (480p)",
+      "logo": "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://stream.ads.ottera.tv/playlist.m3u8?network_id=4065"
+    },
+    {
+      "name": "Starz Kids & Family (1080p)",
+      "logo": "https://i.imgur.com/eE9FzEP.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "http://23.237.104.106:8080/USA_STARZ_FAMILY/index.m3u8"
+    },
+    {
+      "name": "Super Simple Songs (1080p)",
+      "logo": "https://i.imgur.com/3k4F7O9.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://janson-supersimplesongs-1-us.roku.wurl.tv/playlist.m3u8"
+    },
+    {
+      "name": "Teletubbies (720p)",
+      "logo": "https://i.imgur.com/J9iWjWL.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://dv8lsrd8fecw9.cloudfront.net/master.m3u8"
+    },
+    {
+      "name": "ToonGoggles (720p)",
+      "logo": "https://i.imgur.com/JMnxswq.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://amg01329-otterainc-toongoggles-samsungau-ad-4c.amagi.tv/playlist/amg01329-otterainc-toongoggles-samsungau/playlist.m3u8"
+    },
+    {
+      "name": "TVOKids (720p)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8"
+    },
+    {
+      "name": "Watch it KID! (720p)",
+      "logo": "https://i.imgur.com/YNx0j1b.png",
+      "category": "English Kids",
+      "enabled": true,
+      "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245"
     }
   ]
 }
 
+  
