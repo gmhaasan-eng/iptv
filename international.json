@@ -2337,6 +2337,384 @@
       "category": "English Kids",
       "enabled": true,
       "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2245"
+    },
+    {
+      "name": "&TV International (1080p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8"
+    },
+    {
+      "name": "Alankar TV (720p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ALANKAR/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8"
+    },
+    {
+      "name": "All Time Movies (576p)",
+      "logo": "https://yt3.googleusercontent.com/U4INXhwmEUOABHoemQBpI6C9t4jb9iBmDvZ3ZT3lAb9Au_jVl32NL8XDpy-9cBjRJ2LP69Ovzg=s900-c-k-c0x00ffffff-no-rj",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/54/54_0.m3u8"
+    },
+    {
+      "name": "Asianet Cinema (576p)",
+      "logo": "https://mena-img-cdn-lb.aws.playco.com/ev-livechannels-avod/AVODASIANETCINEMAY2025MML/AVODASIANETCINEMAY2025MML-title-logo-en.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://b-tr1.planetcast.in/asianet/master.m3u8"
+    },
+    {
+      "name": "Asianet Movies (396p)",
+      "logo": "https://i.imgur.com/cps67hs.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8"
+    },
+    {
+      "name": "Bhojpuri Cinema (1080p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_BHOJPURI_CINEMA/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://amg01448-samsungin-enterr10bhojpuri-samsungin-ad-fv.amagi.tv/playlist/amg01448-samsungin-enterr10bhojpuri-samsungin/playlist.m3u8"
+    },
+    {
+      "name": "Bollygold (1080p)",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000600Q_20260805T003941SQUARE.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://jmp2.uk/stvp-IN4000600Q"
+    },
+    {
+      "name": "Colors Cineplex (576p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_COLORS_CINEPLEX/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8"
+    },
+    {
+      "name": "Epic Bhojpuri (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/467/master.m3u8"
+    },
+    {
+      "name": "Epic Bhojpuri Digital (1080p)",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG0032BVJ8.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/playlist.m3u8"
+    },
+    {
+      "name": "ETV Cinema (396p)",
+      "logo": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b"
+    },
+    {
+      "name": "ETV Cinema HD (1080p)",
+      "logo": "https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8"
+    },
+    {
+      "name": "Goldmines (576p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8"
+    },
+    {
+      "name": "Goldmines Action (576p)",
+      "logo": "https://yt3.googleusercontent.com/_X6U6bMLF-pTu5wBMFwsSI6aubGrXk2B0kUKdGiLIMqFLyDIne4Ot4ro76BS1S8fX3pWcCwS=s900-c-k-c0x00ffffff-no-rj",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/584/master.m3u8"
+    },
+    {
+      "name": "Goldmines Movies (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8"
+    },
+    {
+      "name": "Indywood TV (720p)",
+      "logo": "https://i.ibb.co/jT3NCPp/logo-tv.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://43wrzjnpqoxe-hls-live.wmncdn.net/indywood/indywoodtv/index.m3u8"
+    },
+    {
+      "name": "Jalsha Movies (1080p)",
+      "logo": "https://i.imgur.com/25eWjX2.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://box.bbaria.net:8083/Jalsha_Movie/tracks-v1a1/mono.m3u8"
+    },
+    {
+      "name": "Kairali We (576p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8"
+    },
+    {
+      "name": "Laxmi TV Gujarati (576p)",
+      "logo": "https://i.imgur.com/8wLfkl9.jpg",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "http://27.124.71.27/Sun_Bangla/index.m3u8"
+    },
+    {
+      "name": "Maha Movie (576p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Maha_Movies.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/48/48_0.m3u8"
+    },
+    {
+      "name": "Mahua Play (1080p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Mahua_Play.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cdn.ottlive.co.in/mahuaplay/index.m3u8"
+    },
+    {
+      "name": "Manoranjan Grand (720p)",
+      "logo": "https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/1011/master.m3u8"
+    },
+    {
+      "name": "Manoranjan Movies (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/47/47_0.m3u8"
+    },
+    {
+      "name": "MH One Movies (576p)",
+      "logo": "",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/639/master.m3u8"
+    },
+    {
+      "name": "Movie Punjab (720p)",
+      "logo": "https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8"
+    },
+    {
+      "name": "Movies Now HD (576p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "http://27.124.71.27/Movies_Now/index.m3u8"
+    },
+    {
+      "name": "NH BollyFlix (1080p)",
+      "logo": "https://i.ibb.co/yF9MPTDK/blyflx.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://jmp2.uk/stvp-IN46000140Q"
+    },
+    {
+      "name": "NH Tamil Gold (1080p)",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400061DB_20260623T015348SQUARE.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://d3arbp6l7f096k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gv6wgpbb4mgwk/playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf"
+    },
+    {
+      "name": "Oscar Movies Bhojpuri (720p)",
+      "logo": "https://dtil.tmsimg.com/assets/s143638_ld_h9_ab.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/233/master.m3u8"
+    },
+    {
+      "name": "Pitaara (1080p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8"
+    },
+    {
+      "name": "Pocket Films",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"
+    },
+    {
+      "name": "Public Movies (576p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_MOVIES/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/239/master.m3u8"
+    },
+    {
+      "name": "Punjabi Shorts (1080p)",
+      "logo": "https://www.thegtcnetwork.com/punjabi-shorts.jpg",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://gtc.ottlive.co.in/punjabshort/index.m3u8"
+    },
+    {
+      "name": "Raj Digital Plus (1080p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_DIGITAL_PLUS/images/LOGO_HD/image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RajTV_Digital_plus/master_1.m3u8"
+    },
+    {
+      "name": "Shemaroo Josh (576p)",
+      "logo": "https://dtil.tmsimg.com/assets/GNLZZGG00297P3E.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/337/master.m3u8"
+    },
+    {
+      "name": "Shubh Cinema TV (720p)",
+      "logo": "https://i.imgur.com/RQhorAG.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8"
+    },
+    {
+      "name": "Sonar Bangla (360p)",
+      "logo": "https://papaji.freetvindia.com/media/1518_FreeTV_Sonar_Bangla.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "name": "Soneri Cinema (360p)",
+      "logo": "https://papaji.freetvindia.com/media/1056_FreeTV_Soneri_Cinema.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8"
+    },
+    {
+      "name": "Sony Max (720p)",
+      "logo": "https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8"
+    },
+    {
+      "name": "South Station (1080p)",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800008CX_20260325T012316SQUARE.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8"
+    },
+    {
+      "name": "Star Maa Movies HD (720p)",
+      "logo": "https://dtil.tmsimg.com/assets/s143826_ld_h15_aa.png?lock=720x540",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8"
+    },
+    {
+      "name": "Studio One + (720p)",
+      "logo": "https://i.imgur.com/yOPB7JB.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/276/master.m3u8"
+    },
+    {
+      "name": "Suriyan TV (576p)",
+      "logo": "https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8"
+    },
+    {
+      "name": "Thalaa TV (1080p)",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8"
+    },
+    {
+      "name": "The Movie Club (1080p)",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN38000072R_20260325T012318SQUARE.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8"
+    },
+    {
+      "name": "The Movie Club +2 (1080p)",
+      "logo": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN40000100Y_20260204T004058SQUARE.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-ytipwjqub3kf8/TMC2_IN.m3u8?ads.ads_cdn=cf&ads.cdn=cf"
+    },
+    {
+      "name": "Tolly TV (1080p)",
+      "logo": "https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/aumnrs.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8"
+    },
+    {
+      "name": "ZB Cinema (1080p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8"
+    },
+    {
+      "name": "Zee Cinema HD (1080p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+      "category": "Indian Movies",
+      "enabled": true,
+      "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+    },
+    {
+      "name": "Dangal 2",
+      "logo": "https://s3.aynaott.com/storage/67b12df982bbb07b6a5af35d691dbb54",
+      "category": "Indian Entertainment",
+      "enabled": true,
+      "url": "https://tvsen6.aynaott.com/U8SSRsqP/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e51e1a1419a8e13a78b319b915184125"
+    },
+    {
+      "name": "Dangal TV (720p)",
+      "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DANGAL/images/LOGO_HD/image.png",
+      "category": "Indian Entertainment",
+      "enabled": true,
+      "url": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8"
+    },
+    {
+      "name": "Enter 10 Bangla",
+      "logo": "https://s3.aynaott.com/storage/2b00567c538d392c8050124f0064c4a1",
+      "category": "Indian Entertainment",
+      "enabled": true,
+      "url": "https://live-bangla.akamaized.net/liveabr/playlist.m3u8"
+    },
+    {
+      "name": "Rongeen TV",
+      "logo": "https://s3.aynaott.com/storage/296b530024a470f52313692636810e04",
+      "category": "Indian Entertainment",
+      "enabled": true,
+      "url": "https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8"
+    },
+    {
+      "name": "Unique TV (576p)",
+      "logo": "https://jiotvimages.cdn.jio.com/dare_images/images/Unique_Tv.png",
+      "category": "Indian Entertainment",
+      "enabled": true,
+      "url": "https://fta.ektv.in/live/688/master.m3u8"
     }
   ]
 }
