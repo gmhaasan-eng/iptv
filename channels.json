@@ -349,13 +349,13 @@
       "enabled": true
     },
     {
-      "name": "Unknown GPCDN tile_7",
+      "name": "Chennel 9",
       "url": "https://nkafmbewiff.gpcdn.net/tile_7/1080p.m3u8",
       "logo": "",
       "enabled": true
     },
     {
-      "name": "Unknown GPCDN tile_5",
+      "name": "Chennel I",
       "url": "https://nkafmbewiff.gpcdn.net/tile_5/1080p.m3u8",
       "logo": "",
       "enabled": true
@@ -379,7 +379,7 @@
       "enabled": true
     },
     {
-      "name": "Unknown GPCDN tile_6",
+      "name": "Dipto TV HD",
       "url": "https://nkafmbewiff.gpcdn.net/tile_6/1080p.m3u8",
       "logo": "",
       "enabled": true
@@ -403,7 +403,7 @@
       "enabled": true
     },
     {
-      "name": "Unknown GPCDN tile_1",
+      "name": "Ekattor TV HD",
       "url": "https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8",
       "logo": "",
       "enabled": true
@@ -415,7 +415,7 @@
       "enabled": true
     },
     {
-      "name": "Bangla Akamai Stream (Unverified)",
+      "name": "Enterr 10 Bangla hd",
       "url": "https://live-bangla.akamaized.net/liveabr/pub-iobanglakp3sff/live_240p/chunks.m3u8",
       "logo": "",
       "enabled": true
@@ -527,25 +527,7 @@
       "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/tracks-v1a1/mono.m3u8",
       "logo": "",
       "enabled": true
-    },
-    {
-      "name": "Unknown Xtream Live",
-      "url": "http://goldenpass.xyz/live/MAGYSHWT8A/MAGB4ETX51/510486.m3u8",
-      "logo": "",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Shamon Cable 44",
-      "url": "https://livetv.shamon-cable.net/proxy/proxy.php?id=ea782608f6d301952d43cb947c642731d254",
-      "logo": "",
-      "enabled": true
-    },
-{
-  "name": "New Live Channel",
-  "url": "https://tvsen5.aynaott.com/TnMn5kZz8/tracks-v1a1/mono.ts.m3u8",
-  "logo": "",
-  "enabled": true
-}
+    }
   ]
 }
       
