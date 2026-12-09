@@ -358,6 +358,174 @@
       "url": "https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8?e=1784102529&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=ae32567acc583949116a1ea5f4410044"
     },
     {
+      "name": "beIN Sports English 1 (576p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/uqVwDrB.png",
+      "enabled": true,
+      "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8"
+    },
+    {
+      "name": "beIN Sports English 2 (576p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/dWNbCyx.png",
+      "enabled": true,
+      "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8"
+    },
+    {
+      "name": "beIN Sports English 3 (576p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/7bxQaJI.png",
+      "enabled": true,
+      "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8"
+    },
+    {
+      "name": "beIN SPORTS XTRA (1080p)",
+      "category": "Sports",
+      "logo": "https://i.ibb.co/HT49GPmB/XTRA-2.png",
+      "enabled": true,
+      "url": "https://bein-xtra-bein.amagi.tv/playlist.m3u8"
+    },
+    {
+      "name": "DAZN Combat (684p)",
+      "category": "Sports",
+      "logo": "https://i.postimg.cc/VsW3Jsrz/logo-DAZN-Combat.png",
+      "enabled": true,
+      "url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+    },
+    {
+      "name": "DAZN Darts x Pluto TV",
+      "category": "Sports",
+      "logo": "https://images.pluto.tv/channels/64b67f0424ade50008a3be17/colorLogoPNG.png",
+      "enabled": true,
+      "url": "https://jmp2.uk/plu-64b67f0424ade50008a3be17.m3u8"
+    },
+    {
+      "name": "DD Sports (1080p)",
+      "category": "Sports",
+      "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+      "enabled": true,
+      "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8"
+    },
+    {
+      "name": "DD Sports HD (1080p)",
+      "category": "Sports",
+      "logo": "https://dtil.tmsimg.com/assets/s158255_ld_h15_aa.png?lock=720x540",
+      "enabled": true,
+      "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8"
+    },
+    {
+      "name": "ESPN 2 HD (720p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/00tsvjE.png",
+      "enabled": true,
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8"
+    },
+    {
+      "name": "ESPN8: The Ocho (1080p)",
+      "category": "Sports",
+      "logo": "https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png",
+      "enabled": true,
+      "url": "https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8"
+    },
+    {
+      "name": "ESPN (United States) HD (720p)",
+      "category": "Sports",
+      "logo": "https://imgx.fubo.tv/station_logos/espn-hd_c.png",
+      "enabled": true,
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8"
+    },
+    {
+      "name": "ESPNU HD (720p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/HiBrysh.png",
+      "enabled": true,
+      "url": "http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8"
+    },
+    {
+      "name": "Eurosport 1 (1080p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/olQJgm7.png",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Eurosport 1 UK (720p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/olQJgm7.png",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Eurosport 2 (1080p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/f56dHgR.png",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Eurosport 2 UK (540p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/f56dHgR.png",
+      "enabled": true,
+      "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8"
+    },
+    {
+      "name": "Fox Sports 1 (720p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/O9BapV9.png",
+      "enabled": true,
+      "url": "http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8"
+    },
+    {
+      "name": "Fox Sports HD",
+      "category": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png",
+      "enabled": true,
+      "url": "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1552.m3u8"
+    },
+    {
+      "name": "Fox Sports News (1080p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/FhMQrJk.png",
+      "enabled": true,
+      "url": "https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8"
+    },
+    {
+      "name": "NBA TV (720p)",
+      "category": "Sports",
+      "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/d/d2/NBA_TV.svg/960px-NBA_TV.svg.png",
+      "enabled": true,
+      "url": "http://23.237.104.106:8080/USA_NBA/index.m3u8"
+    },
+    {
+      "name": "Setanta Sports 3 (1080p)",
+      "category": "Sports",
+      "logo": "https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013",
+      "enabled": true,
+      "url": "http://85.117.61.84/setanta3/index.m3u8"
+    },
+    {
+      "name": "T Sports 7 (240p)",
+      "category": "Sports",
+      "logo": "https://i.imgur.com/KyI0s5n.png",
+      "enabled": true,
+      "url": "https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8"
+    },
+    {
+      "name": "TNT Sports Premium ArgentinaHD (1080p)",
+      "category": "Sports",
+      "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TNT_Sports_Premium_%28Argentina%29.png/960px-TNT_Sports_Premium_%28Argentina%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail",
+      "enabled": true,
+      "url": "http://181.78.79.131:8000/play/a0q9"
+    },
+    {
+      "name": "Willow Sports (1080p)",
+      "category": "Sports",
+      "logo": "https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",
+      "enabled": true,
+      "url": "https://d36r8jifhgsk5j.cloudfront.net/Willow_TV.m3u8"
+    },
+    {
       "name": "DW News",
       "logo": "https://s3.aynaott.com/storage/0ce159bdea29fce7e3e85d12bc8a10c5",
       "category": "News",
