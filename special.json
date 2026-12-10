@@ -7,7 +7,231 @@
       "logo": "",
       "category": "International",
       "type": "hls"
-    }, 
+    },
+    {
+      "id": "27b88c03-5af1-4b76-9942-b983b1404478",
+      "name": "Colors Bangla Cenema",
+      "url": "http://live.balajibroadband.com:3500/live/1657.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "78e2b645-3a25-4b6d-9d0a-758abb6516f2",
+      "name": "Colors Bangla HD",
+      "url": "http://live.balajibroadband.com:3500/live/756.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "bc4da6b5-aa1f-43ed-842a-fbcb87b3e535",
+      "name": "Colors Super",
+      "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:colorssuper1.smil/chunklist_b1928000.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "c6f7b05b-0a7c-437b-9139-5436f7da8641",
+      "name": "Fight TV",
+      "url": "https://streams2.sofast.tv/ptnr-yupptv/title-FIGHT-TV-ENG_yupptv/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/70e45fc8-1f6c-4492-ac26-9868f70f4e02/aa5b1380-fbb4-48a4-a03d-21fe36643886/1.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "63b54bf1-efb7-4f53-829d-6ba9e3ba477e",
+      "name": "HBO",
+      "url": "http://45.228.234.30:16000/play/a008/26077600.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "8d087869-b9dc-4605-9bb7-c0b20691247a",
+      "name": "History_HD_NW18_MOB-video=1272000.m3u8",
+      "url": "https://n18syndication.akamaized.net/bpk-tv/History_HD_NW18_MOB/output01/History_HD_NW18_MOB-video=1272000.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "63154d07-67bc-4835-8eb7-43cd2223749c",
+      "name": "History2",
+      "url": "http://88.212.15.50/live/test_h2/playlist.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "686f3a18-0ef6-4b45-a39e-93ccf110c6da",
+      "name": "Hollywood HD",
+      "url": "http://iptv.prosto.tv:7000/ch50/video.m3u8",
+      "logo": "",
+      "category": "Movie",
+      "type": "hls"
+    },
+    {
+      "id": "6235efac-df68-4c69-9496-b0e9e3012c2d",
+      "name": "ME TV",
+      "url": "https://iptvbd.live/metv1080/1080.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "023c58c7-4479-4bf4-90cc-21f609fe2922",
+      "name": "Star jalsha",
+      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "2d221cf7-c47a-4b7f-ae4e-78ffe3179be2",
+      "name": "Sananda TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "4f69628c-50d4-461e-afb0-1ab2cbea810a",
+      "name": "Sanada HD",
+      "url": "http://27.124.71.27/Willow_Extra/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "944706c8-1a47-42f4-9b51-6fa466b9cbeb",
+      "name": "Samay TV bd",
+      "url": "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "ca8308ed-cd1a-449e-8e50-ae41e0dbcd7a",
+      "name": "Sonic Bagla",
+      "url": "http://live.balajibroadband.com:3500/live/1345.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "d31dc100-8919-4f0b-86ec-3c12758ee3cc",
+      "name": "Sony Ent Television",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_k7nm9px2qw4vz8a_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "9cbcdf8e-faf9-4d6f-8c95-da99eabc82f8",
+      "name": "Sony Max",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "888b013d-4097-4d6d-b99f-b01d33252a68",
+      "name": "Sony Max 1",
+      "url": "http://live.balajibroadband.com:3500/live/3418.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "00f3579b-4237-4cc8-93bf-53c8820b7e2c",
+      "name": "Sony Max 2",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_max_2_h2gn8bv4sk6tp9m_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "36893edd-f631-4e69-9153-c28f1af04ea7",
+      "name": "Sony Movie",
+      "url": "https://a-cdn.klowdtv.com/live1/smc_720p/chunks.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "6f3e17bf-2269-4c43-a8c1-cb62ec233351",
+      "name": "Sony Hits Action",
+      "url": "https://5098a8b860504a3690fd2e7c0a18d68f.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-817-FR-SONYONEHITSACTION-LG_FR/0fe77621-a314-440d-a8dc-43ee90984b3e/1.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "7fde0378-0eb7-423f-9132-805aa16a4c84",
+      "name": "Sony PIX HD",
+      "url": "http://live.balajibroadband.com:3500/live/762.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "f95da52a-7f67-42c2-9f06-dfe3d1f30ddd",
+      "name": "Sony SAB",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "a6129ce2-1a3e-4ad3-959c-17aa0741e541",
+      "name": "Sony ten1",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_1_j5wk9mr2xp7tq3v_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "28859c1c-143b-439d-8fec-0220fbd00780",
+      "name": "Sony Ten 2",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_2_r6bv1yn8pk4wm9q_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "8c5c1128-d5af-485e-a6e2-41097b3191dc",
+      "name": "Sony Ten 5",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_ten_5_n3tm7xp2lv9fd8z_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "0ac58f4f-a4c4-44d3-bb66-676919afe8d0",
+      "name": "Star Action HD",
+      "url": "http://85.237.89.159:3342/ar-s/STAR-Action-HD/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "77073827-0488-4838-9216-b03bfc6ab1e1",
+      "name": "Star Bharat",
+      "url": "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "d7360a70-dbe1-4de5-b3ca-f6c11d9081c5",
+      "name": "STAR.GOLD2.HD.m3u8",
+      "url": "https://ziboplay.mirpur.cloud/newr/STAR.GOLD2.HD.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },    
     {
       "id": "international-002",
       "name": "Zing",
