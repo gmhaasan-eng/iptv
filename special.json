@@ -1,13 +1,5 @@
 {
   "channels": [
-     {
-      "id": "international-001",
-      "name": "Zee Cinema",
-      "url": "https://j6nfugukcl.gpcdn.net/tile_5/360p.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
     {
       "id": "27b88c03-5af1-4b76-9942-b983b1404478",
       "name": "Colors Bangla Cenema",
@@ -231,802 +223,190 @@
       "logo": "",
       "category": "Special",
       "type": "hls"
-    },    
+    },
     {
-      "id": "international-002",
-      "name": "Zing",
-      "url": "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m_480/index.m3u8",
+      "id": "d16ac785-1d45-4816-be28-0e827e686aba",
+      "name": "Star PLUS hd",
+      "url": "http://38.96.178.205/STARPLUS/tracks-v1a1/mono.m3u8",
       "logo": "",
-      "category": "International",
+      "category": "Special",
       "type": "hls"
     },
     {
-      "id": "international-003",
-      "name": "Sony SAB",
-      "url": "https://drk6xq0vhn.gpcdn.net/hls/sony_sab_b3rt8lp1kx9fm6y_720/index.m3u8",
+      "id": "1ffd3849-fcff-4524-8b73-065ae104c2b2",
+      "name": "TLC",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd_720/index.m3u8",
       "logo": "",
-      "category": "International",
+      "category": "Special",
       "type": "hls"
     },
     {
-      "id": "international-004",
-      "name": "Sony SET Max",
-      "url": "https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8",
+      "id": "b419918c-204b-4f71-82c8-e44323ab1d65",
+      "name": "Sony Ten Cricket",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8",
       "logo": "",
-      "category": "International",
+      "category": "Special",
       "type": "hls"
     },
     {
-      "id": "international-005",
-      "name": "Shemaroo Josh",
-      "url": "https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/tracks-v1a1/mono.m3u8",
+      "id": "e6ff8987-0db6-49c6-87be-36e764dea185",
+      "name": "T sports",
+      "url": "http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8",
       "logo": "",
-      "category": "International",
+      "category": "Special",
       "type": "hls"
     },
     {
-      "id": "international-006",
-      "name": "Disney Junior",
-      "url": "http://190.93.224.42/DISNEY-JR/tracks-v1a1/mono.ts.m3u8",
+      "id": "ce012268-527e-4b22-a539-ee00a78927ef",
+      "name": "Thikana Television",
+      "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/chunklist_w2007398311.m3u8",
       "logo": "",
-      "category": "International",
+      "category": "Special",
       "type": "hls"
     },
     {
-      "id": "international-007",
-      "name": "Star Sports Hindi",
-      "url": "https://starsportshindiii.pages.dev/720p.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-008",
-      "name": "Travelxp",
-      "url": "https://travelxp-travelxp-1-eu.rakuten.wurl.tv/playlist.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-009",
-      "name": "Madani Channel",
-      "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/3.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-010",
-      "name": "Joo Music",
-      "url": "https://livecdn.live247stream.com/joomusic/tv/joomusic/stream/chunks.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-011",
-      "name": "DW",
-      "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream03/streamPlaylist.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-012",
-      "name": "TV One UK",
-      "url": "https://app.ncare.live/live-orgin/tvoneuksni.stream/playlist.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-013",
-      "name": "Zee Anmol Cinema",
-      "url": "http://103.175.73.12:8080/live/271/271_0.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-014",
-      "name": "Colors",
-      "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b1928000.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-015",
-      "name": "Colors Cineplex",
-      "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b696000.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-016",
-      "name": "Dhoom Music",
-      "url": "https://cdn.pishow.tv/ott/live/1456/1456_0.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-017",
-      "name": "Movies Now",
-      "url": "http://27.124.71.27/Movies_Now/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-018",
-      "name": "Sony Ten 3 HD",
-      "url": "https://r2.amml.in/sony-ten-3-hd/live.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-019",
-      "name": "ZB Catun",
-      "url": "https://server.zillarbarta.com/zbcatun/video.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-020",
-      "name": "ZB Cinema",
-      "url": "https://server.zillarbarta.com/ZBCINEMA/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "id": "international-021",
-      "name": "Zoom",
-      "url": "https://d2esfk1pb9cdob.cloudfront.net/chunklist_0.m3u8",
-      "logo": "",
-      "category": "International",
-      "type": "hls"
-    },
-    {
-      "name": "Unknown Channel 01",
-      "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/773735.ts",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 02",
-      "url": "https://3f56f997.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/096daf75-2a7c-4b02-b8af-67c25becac28/5.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 03",
-      "url": "https://cdn4.mjunoon.tv:8087/streamtest/118M/chunks.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 04",
-      "url": "https://tvsen6.aynaott.com/pKb5k6NnzxsKpWUs6E8M/tracks-v1a1/mono.ts.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Live Bangla TV",
-      "url": "https://live-stream.utkalbongo.com/hls/livebanglatvstream.m3u8",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "BHI Channel",
-      "url": "https://server.livelegitpro.in/bhichannel/bhichannel/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 05",
-      "url": "https://xtream.kbhub.online/live/kblivetv/kblivetv/23306.ts",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Discover Pakistan",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/discoverpakistan.stream/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Documentary",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 06",
-      "url": "https://nkafmbewiff.gpcdn.net/tile_1/1080p.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 07",
-      "url": "https://live1.entertv.com.bd/entertv/tracks-a1/index.fmp4.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "AXN BLACK",
-      "url": "http://50.7.120.34:8080/AXN_BLACK/tracks-v1a1/mono.m3u8",
-      "logo": "http://img.platform.wurl.dev/channel/1206/lg/4adf47/LG-400x225_v1.png",
-      "group": "Special",
-      "enabled": true
-    },
-    {
-      "name": "Channel 210 - Source 1",
-      "url": "http://1598364.1567738636.growthtry.com/live/4dfoydR2gZ/clever3still/210.ts?token=ShJcU0BbQQNHDFEPD1QFW18DBgMEVlACUlAHAVRUBQJUUQNWAAAHClAbGBpEF0dcWF1vWQIXXlMAUk4VEBdWQG5ZUBAJEVIMXAEHDgNBGRtNWV1VRA9VVghXWgddVgoLHRJEW1cRWRtdDAMNBFEXFRtVSEQDRwoAXT0GUhMNUFcTClpHX19PGwpXa1xSDlRXXRIKElYXSENYERIVX0Z0Xl5SVV4TcAxUCExaUVQCQVBWXhIcRFcNFUMDFlJHXhEDCQgMEB8RAFYQV0BKTkEPG3t0EhxEUBwVVAwRXgoKEQgTREcQHxEKSjpLUUtDEVBYVFVCElwXVEMdQA9WHTtQXV9eUVFHWgxXFhsOGgZBGRtUX15ZEloWPkELBhVfRgIHBQMBAgoRTxsQTF1cFVkXWwAACQFXUVJWBwFWBFVWUFEGBVVTCwRbAVEOVQwEAlYbRA==",
-      "logo": "",
-      "group": "Special",
-      "enabled": true
-    },
-    {
-      "name": "Channel 210 - Source 2",
-      "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/210.ts",
-      "logo": "",
-      "group": "Special",
-      "enabled": true
-    },
-    {
-      "name": "Channel 9384",
-      "url": "http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/9384.ts",
-      "logo": "",
-      "group": "Special",
-      "enabled": true
-    },
-    {
-      "name": "Enterr 10 Bangla",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 08",
-      "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/acbf96ca-653c-48b5-9885-f8317b36cc91/0.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "G Series Drama",
-      "url": "https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Gazi TV",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8?nimblesessionid=1339238563",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "Goldmines",
-      "url": "https://mumt04.tangotv.in/m18aqlK4GOLDMINES/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Movies",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 09",
-      "url": "https://cdn4.mjunoon.tv:8087/streamtest/166M/chunks.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 10",
-      "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/632c3230-5455-440e-a5cc-3d3340a340d8/0.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 11",
-      "url": "https://j6nfugukcl.gpcdn.net/tile_2/1080p.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 12",
-      "url": "https://j6nfugukcl.gpcdn.net/tile_3/1080p.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Iqra Bangla TV",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/iqrabanglatvoffice.stream/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Religious",
-      "enabled": true
-    },
-    {
-      "name": "Jalsha Bangla",
-      "url": "https://dish.porosh.com.bd/hls/jalshabangla.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "KTV Bangla",
-      "url": "https://server1.jadubd.com/ktvbangla/ktvbangla/chunklist_w137822637.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Kairali TV",
-      "url": "https://streams.tangotv.in/KAIRALI/ORIGIN/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 13",
-      "url": "https://tvsen6.aynaott.com/mzwbzfZ4/tracks-v1a1/mono.ts.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 14",
-      "url": "https://cdn.pishow.tv/ott/live/1147/1147_0.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "MatribhumI TV",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/matribhumitv.stream/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "ME TV",
-      "url": "https://iptvbd.live/metv1080/1080.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 15",
-      "url": "https://cdn.pishow.tv/ott/live/10012/10012_1.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "NRB TV",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/nrb-eu.stream/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 16",
-      "url": "https://cdn.pishow.tv/ott/live/1499/1499_1.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "PTC Punjabi Gold",
-      "url": "https://streams.tangotv.in/PTCPUNJABIGOLD/ORIGIN/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Prime TV",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/primetv.stream/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Pulari TV",
-      "url": "https://mumbai-edge.smartplaytv.in/PulariTV/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "The Q",
-      "url": "https://samitaorigin.tangotv.in/THEQ/SAMITAORIGIN/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "R Plus Gold",
-      "url": "https://stream.ottlive.co.in/rplusgold/tracks-v3a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Rajdhani Cable TV",
-      "url": "https://stream.shariarsuvo.com/hls5/rajdhanicable.m3u8",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "Rana Cable TV",
-      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "Rongeen TV",
-      "url": "https://stream.ottlive.co.in/rongeentv/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 17",
-      "url": "http://2071366.3259760735.gulfnova.co/live/sree1602/9196sree/198.ts?token=ShJcU0BbQQNHWwUMDlVXC1wGCAAEV11YCFQEBFBcCgpVVAMABFdXD1AbGBpEF0dcWF1vWQIXXlAIWk4VEBdWQG5ZUBAJEVEJUggHDgFBGRtNWV1VRA9VVghXVwNVXAMFHRJEW1cRWRtXDwcLAlsHGxUSVUgSUBYPUA49UwASWlFUEg5cRl8PFUdWWmdTBlhYV1QSCkQFRk0TCxFHR14RdV1fVlNfEyBWCFRBVl4AVE1QX14SShcGCEUQA0MARgkQBQAEBxEfQVoKTFpMRRoXAxtydBJKFwEZRQcMRAwLXRALEkBBER9BUBZmRl1EF0dcWF1VQkQPRlETTkBaBBxsUV5eWldQRwpWC0oWAhVSFxUbXV9eD0ELE24SC1NHXhEECQEABgMRTxsQTF1cFVkXCgBRUlJfDFRWBloAVlEFCwoFCARTUVVbAVJaBAwDVQ0bRA==",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 18",
-      "url": "http://filex.me:8080/live/3114654477/5787654467/955390.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 19",
-      "url": "http://1716770.2734259971.growthtry.com/live/1Aoen7elp5/IgMJ60tmAa/23218.ts?token=ShJcU0BbQQNHXQMLAVpTDAkAAwZSAVZUBQZRDwMGUFQBUlBXC1AFCVwbGBpEF0dcWF1vWQIXXlMCUFMPSUZGQVRCa1tXEVkbVA4FDgBUBRsVEkRZC1BGWwBVWwJQUAMKCQUYEENaBxtfGwIJB1sFDhscElUeQQETXwMOaAEBRVtSVRYIXUYPVUkbW1ZoB1BUWF5UElwXVEMdQAtEFUYJEHZcW1BSX0N6ClRZTVkKVlhNWV9eRBlGA1gWEFYRAREIEwEGBwcRTxsGVkFWQxFMGwMScnREGUYESRYHWRYNXFwTChZGQBFPGwxKa0pSEEFLXFFdVRQXXkMBQE4VCAVLbVJfWlxWUBdQCldHGg1BBBsVEl1fCFwQDkM9El4BRgkQAAAGBQsBWhtJG0FNXgcXAxsJUwNVAlFYA1tXVARXUgpTVg1RUQQBDVMIV1lUUQRaDRJN",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Shemaroo TV",
-      "url": "https://mumt06.tangotv.in/qYyB8fXVSHEMAROOTV/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Shemaroo Umang",
-      "url": "https://mumt04.tangotv.in/m18aqlK4SHEMAROOUMANG/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Sony Aath",
-      "url": "http://27.124.71.27/Sony_Aath/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Sony HD (unverified)",
-      "url": "http://38.96.178.205/SONYHD/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 20",
-      "url": "http://filex.me:8080/live/3114654477/5787654467/56.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 21",
-      "url": "http://topabotv.xyz/live/006a9d4c69/2ae3f18e5b29/281265.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Life OK UK",
-      "url": "https://d1taaads3ztvmu.cloudfront.net/120723/smil:lifeokuk.smil/chunklist_b2628000.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Star Plus UK",
-      "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunklist.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 22",
-      "url": "https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Tara TV",
-      "url": "https://legitpro.co.in/taratv/taratv/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
+      "id": "c4d3367a-6ea5-49d9-be99-231ce138d1d7",
       "name": "Thikana TV",
-      "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/chunklist_w447451332.m3u8",
+      "url": "https://5dd3981940faa.streamlock.net/thikanatv/thikanatv/chunklist_w1415903926.m3u8",
       "logo": "",
-      "group": "Entertainment",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Zee Bangla",
+      "id": "299533b1-649b-4f0c-93c6-68ae7daddbed",
+      "name": "Tom & Jeree",
+      "url": "https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us_720.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "6454f5e7-efdf-4812-ae05-bedec1ce32bb",
+      "name": "UTV Ultimate",
+      "url": "https://724f497eced04feb8cd5e11143736a1c.mediatailor.us-west-2.amazonaws.com/v1/manifest/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-893-UFCDOMESTIC-LG_US/f37f0804-31fa-4f3b-896e-fb50ce4a4ed3/5.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "7081e85b-0b55-4e08-958f-d088d49b646b",
+      "name": "Willow ",
+      "url": "http://192.142.27.29/live/play/YVRsTE5XbFRTekZxVEhGb2QydzBjazVwTjFwblZGTlpXRkl2ZW1RNFZITmpUemxpTDNWbWRtWjFTVDA9/809386",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "31c55ed5-9dcc-4acf-850d-9816c0c9da74",
+      "name": "Willow2 Cricket",
+      "url": "http://192.142.30.5/live/play/V21Wc2NVa3hiVlJZUkRCaVF5dGtXVWhYYzFCTlJtTnJWRzVMU21oSUwydEtUbloyYUhCUFlsRkZhejA9/809387",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "a10d1356-90c7-45f8-a395-84ba65e953c6",
+      "name": "WW",
+      "url": "https://dpv6ceilvhyrw.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ufe851j0vqbg/b1d907d6-30df-4dc7-94a9-b96241263050/5.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "c408acc2-d339-4c61-80f1-5039bce82db1",
+      "name": "WWE Central",
+      "url": "https://dpv6ceilvhyrw.cloudfront.net/720p-en-vtt/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "044f3711-b7fe-4579-95e1-4e44019363c0",
+      "name": "Zee Action",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_action_y1kb7mn3xd8vr5w_720/index.m3u8",
+      "logo": "",
+      "category": "Special",
+      "type": "hls"
+    },
+    {
+      "id": "24f90606-9bd8-4ccd-aace-b79d6c6a9d8b",
+      "name": "Zee Bangla HD",
       "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8",
       "logo": "",
-      "group": "Entertainment",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Unknown Channel 23",
-      "url": "http://1716770.2734260009.growthtry.com/live/1Aoen7elp5/IgMJ60tmAa/410.ts?token=ShJcU0BbQQNHCwIIVgcGCV9TUQBUUAZRA1ZbUgMBBwdTVVUKVQZbDVEbGBpEF0dcWF1vWQIXXlUAUk4VEBdWQG5ZUBAJEVIOVA8DDwdBGRtNWV1VRA9VVghXVwNUUAcDHRJEW1cRWRtXCAEAAVQBGxUSVUgSUBYPUA49UwASWlFUEg5cRl8PFUdWWmdTBlhYV1QSCkQFRk0TCxFHR14RdV1fVlNfEyBWCFRBVl4AVE1QX14SShcGCEUQA0MARgkQAAMHCxEfQVoKTFpMRRoXAxtydBJKFwEZRQcMRAwLXRALEkBBER9BUBZmRl1EF0dcWF1VQkQPRlETTkBaBBxsUV5eWldQRwpWC0oWAhVSFxUbXV9eD0ELE24SC1NHXhEDAAgHAgYAQRVHTEFRU0EPG1xUAlNeVldRAVAHVAMBVgJXBFICVwYFCgRdA15WAFEMG00=",
+      "id": "5d6dfa6e-6296-4af8-9457-f368fcf52be9",
+      "name": "zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z.m3u8",
       "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Unknown Channel 24",
-      "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/410.ts",
+      "id": "2f5a8fa8-f2f3-4d5a-9c3e-8ea88660c905",
+      "name": "Zee Bharat",
+      "url": "https://dt3lrqnyx3dks.cloudfront.net/index_3.m3u8",
       "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Zingabad",
-      "url": "https://stream.ottlive.co.in/zingabad/tracks-v3a1/mono.m3u8",
+      "id": "8d1dd625-856a-46f8-aff9-51f53523f8dd",
+      "name": "Zee CAFE",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_caf%C3%A9_f4rn9wp5kx2tm7v_720/index.m3u8",
       "logo": "",
-      "group": "Entertainment",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
-     {
-      "name": "Star Sports 1",
-      "url": "http://103.114.11.37:8081/Star-sports-1/tracks-v1a1/mono.m3u8?token=scn",
+    {
+      "id": "f14825df-85d5-474f-b0b6-958bcc6d211a",
+      "name": "Zee Cenema HD",
+      "url": "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8",
       "logo": "",
-      "group": "Sports",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Star Gold 2",
-      "url": "http://107.167.16.138/stargold2/index.m3u8?token=test",
+      "id": "b767014f-a8db-4a0e-8bed-06d12afe4f83",
+      "name": "Zing",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/zing_r2wp8mv4kq1yt6m_720/index.m3u8",
       "logo": "",
-      "group": "Movies",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Enter TV",
-      "url": "https://live1.entertv.com.bd/entertv/tracks-a1/index.fmp4.m3u8",
+      "id": "08167991-cbb5-4bd4-8907-4dc85badb4e6",
+      "name": "Zoom Music",
+      "url": "https://mumbai-edge.smartplaytv.in/Zoom/index.m3u8",
       "logo": "",
-      "group": "Entertainment",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Enterr 10 Bangla",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/tracks-v1a1/mono.m3u8",
+      "id": "26349378-b898-4c7f-99fe-d329bcc32cf3",
+      "name": "THE Movie Club",
+      "url": "https://d2tiq0lnb179mp.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-gp7rpz72nscfl/c6d5243a-f889-4ab4-aaa5-67963b40cea0/2.m3u8",
       "logo": "",
-      "group": "Entertainment",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Unknown Channel 01",
-      "url": "https://fta.ektv.in/live/467/467_0_aac.m3u8",
+      "id": "ee38c086-3b10-483c-946d-73e35058dd87",
+      "name": "The Movie Club 2",
+      "url": "https://cc-el8oh7stk6uz8.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-el8oh7stk6uz8/da024f5d-822c-45b6-b087-7bc55fa04ed9/3.m3u8",
       "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     },
     {
-      "name": "Unknown Channel 02",
-      "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/140d99ae-c1a4-4852-90b7-6df14579bdb1/0.m3u8",
+      "id": "855a7f36-6121-42d7-9b79-ddba955331e1",
+      "name": "Star Sports 2 Celect",
+      "url": "https://aegis-cloudfront-1.tubi.video/cb66e7f1-039e-4e9d-82d9-0e2032e6803e/playlist.m3u8",
       "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Gazi TV",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8?nimblesessionid=1341614993",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "YTV",
-      "url": "https://tvsen6.aynaott.com/ytv/tracks-v1a1/mono.ts.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 03",
-      "url": "http://51.255.167.118/live/testlivestream/testlivestream/49.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Hindi Hits HD",
-      "url": "http://146.59.253.52:8080/hindihitshd/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Music",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 04",
-      "url": "https://j6nfugukcl.gpcdn.net/tile_3/1080p.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 05",
-      "url": "https://dai.google.com/linear/hls/pb/event/JCAm25qkRXiKcK1AJMlvKQ/stream/47ad038c-695e-41d2-a3c5-e1f4d5e0a05a:TPE/variant/b747bf7f16eca8387cf3b154486dd818/bandwidth/1628000.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-     {
-      "name": "Star Sports 1",
-      "url": "http://103.114.11.37:8081/Star-sports-1/tracks-v1a1/mono.m3u8?token=scn",
-      "logo": "",
-      "group": "Sports",
-      "enabled": true
-    },
-    {
-      "name": "Star Gold 2",
-      "url": "http://107.167.16.138/stargold2/index.m3u8?token=test",
-      "logo": "",
-      "group": "Movies",
-      "enabled": true
-    },
-    {
-      "name": "Enter TV",
-      "url": "https://live1.entertv.com.bd/entertv/tracks-a1/index.fmp4.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Enterr 10 Bangla",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlENTERR10BANGLA/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Entertainment",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 01",
-      "url": "https://fta.ektv.in/live/467/467_0_aac.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 02",
-      "url": "https://cc-8hy4a26pz2uos.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8hy4a26pz2uos/140d99ae-c1a4-4852-90b7-6df14579bdb1/0.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Gazi TV",
-      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/chunks.m3u8?nimblesessionid=1341614993",
-      "logo": "",
-      "group": "Bangla",
-      "enabled": true
-    },
-    {
-      "name": "YTV",
-      "url": "https://tvsen6.aynaott.com/ytv/tracks-v1a1/mono.ts.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 03",
-      "url": "http://51.255.167.118/live/testlivestream/testlivestream/49.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Hindi Hits HD",
-      "url": "http://146.59.253.52:8080/hindihitshd/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "group": "Music",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 04",
-      "url": "https://j6nfugukcl.gpcdn.net/tile_3/1080p.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Unknown Channel 05",
-      "url": "https://dai.google.com/linear/hls/pb/event/JCAm25qkRXiKcK1AJMlvKQ/stream/47ad038c-695e-41d2-a3c5-e1f4d5e0a05a:TPE/variant/b747bf7f16eca8387cf3b154486dd818/bandwidth/1628000.m3u8",
-      "logo": "",
-      "group": "Uncategorized",
-      "enabled": true
-    },
-    {
-      "name": "Somoy TV • YouTube Live",
-      "url": "https://www.youtube.com/channel/UCxHoBXkY88Tb8z1Ssj6CWsQ/live",
-      "logo": "",
-      "enabled": true
-    },
-    {
-      "name": "Jamuna TV • YouTube Live",
-      "url": "https://www.youtube.com/channel/UCN6sm8iHiPd0cnoUardDAnw/live",
-      "logo": "",
-      "enabled": true
-    },
-    {
-      "name": "Channel 24 • YouTube Live",
-      "url": "https://www.youtube.com/channel/UCHLqIOMPk20w-6cFgkA90jw/live",
-      "logo": "",
-      "enabled": true
-    },
-    {
-      "name": "ATN News Live • YouTube",
-      "url": "https://www.youtube.com/channel/UCKlhfq1ILoAFav7iw5iCnfA/live",
-      "logo": "",
-      "enabled": true
-    },
-    {
-      "name": "NTV News • YouTube Live",
-      "url": "https://www.youtube.com/channel/UCUDQdVsKssximyFwg4IxnOQ/live",
-      "logo": "https://i.imgur.com/l75bDTx.png",
-      "enabled": true
-    },
-    {
-      "name": "NTV Natok • YouTube Live",
-      "url": "https://www.youtube.com/channel/UCsjSRfeVFmJcps2Bki1dRCw/live",
-      "logo": "https://i.imgur.com/l75bDTx.png",
-      "enabled": true
-    },
-    {
-      "name": "BanglaVision Live • YouTube",
-      "url": "https://www.youtube.com/channel/UCAIEufoszs1J38-pKECORRg/live",
-      "logo": "https://i.imgur.com/nCWgp38.png",
-      "enabled": true
-    },
-    {
-      "name": "Bongo • YouTube Live",
-      "url": "https://www.youtube.com/channel/UC9nuJbEL-AMJLLqc2-ej8xQ/live",
-      "logo": "",
-      "enabled": true
+      "category": "Special",
+      "type": "hls"
     }
   ]
 }
