@@ -1,6 +1,318 @@
 {
   "channels": [
     {
+    "name": "Star Sports 1 Hindi",
+    "tvg_id": "0019d37b-e244-4c64-85da-cf0b817141ab",
+    "tvg_name": "Star Sports 1 Hindi",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://starsportshindiii.pages.dev/720p.m3u8"
+  },
+  {
+    "name": "Star  Ation Hoywood",
+    "tvg_id": "76c53583-94d5-43d8-8552-320e86791bc3",
+    "tvg_name": "Star  Ation Hoywood",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightningintern-actionhollywood-samsungnz/cb573d1e786c648f99d43e60cef24982847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258af724cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7aae659178a6aa5e5011e90274dfa83439fd501b289d55e83438074a3119a96f6dfd2138be4295293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f947b77420df30513b301934ec647e2d00438d5806ddac39fd7434a38e4e052772eb3ecaf84b95a5b07c8cad08b8c2006fcd21c794cc827be484f69c0ad9b46c4ab11e763e59c1320c76fe0e80b6b5d2ad21586ad00f604d9cef5d7194a4f6805384b3cc89540d433d474a4cf5c74121d04e5ad5cca82d649232261b2c00f845d4be29bbc8ad1586f9120030cbc29997a157cc0315b79e706f08e7339da7144d6637db3731db46fd0f46cf9aed0e0461cb0ddcc4db62fccbd18ddfb07e63c6e0d4ce3bc7c11150c4ed1e8671f39369616b39d99b7057c6a86c0c4f0c45c2f147946027eecccd330cade8e796755ab35016f7b171b937ea64ad712460d2b8953939b007a8109363ea4c01b58496782c7a18be4879217551e7a486d8149499181e88e01ab1079b61e1b699ad67d/183/1280x720_2657600/index.m3u8"
+  },
+  {
+    "name": "Zee Bangla HD",
+    "tvg_id": "924d6994-e607-4a8c-8c14-062d47a6d36c",
+    "tvg_name": "Zee Bangla HD",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8"
+  },
+  {
+    "name": "Wild Nature",
+    "tvg_id": "b9f09eb8-e727-419a-99cd-a6c1ad52e7f9",
+    "tvg_name": "Wild Nature",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://wildearth-plex.amagi.tv/masterR432p.m3u8"
+  },
+  {
+    "name": "CH Win",
+    "tvg_id": "21014330-5d0f-4b37-a3c8-da71ab46e9a3",
+    "tvg_name": "CH Win",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8"
+  },
+  {
+    "name": "Color Ceneplex",
+    "tvg_id": "c168e803-bec0-4df0-af25-5e482393e138",
+    "tvg_name": "Color Ceneplex",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:rishteycineplexukdev.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Massranga HD",
+    "tvg_id": "9834296e-d405-49be-8959-d01f6fe8350e",
+    "tvg_name": "Massranga HD",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://mtv.sunplex.live/MAASRANGA/index.m3u8"
+  },
+  {
+    "name": "G-Series",
+    "tvg_id": "d9f5eea5-b8eb-47c9-b26d-2ef102c29371",
+    "tvg_name": "G-Series",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://vods2.aynaott.com/gseriesDrama/tracks-v1a1/mono.ts.m3u8"
+  },
+  {
+    "name": "Star Jalsha",
+    "tvg_id": "fb2599b3-5c5c-4e4c-abb7-2ddd98de3bb5",
+    "tvg_name": "Star Jalsha",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Star sports Khel",
+    "tvg_id": "771da602-278c-43c9-9f11-c8975989295e",
+    "tvg_name": "Star sports Khel",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "http://103.175.73.12:8080/live/151/151_0.m3u8"
+  },
+  {
+    "name": "Star Pravah HD",
+    "tvg_id": "36be7514-e9b6-467b-95fb-1fc4a87eb726",
+    "tvg_name": "Star Pravah HD",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starpravah.smil/chunklist_b1928000.m3u8"
+  },
+  {
+    "name": "Moview Action",
+    "tvg_id": "9ba62863-e89d-4218-a706-a00173fab8f2",
+    "tvg_name": "Moview Action",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx011/720p-d/index.m3u8"
+  },
+  {
+    "name": "Moview Thriller",
+    "tvg_id": "ed928910-8272-452a-b34a-8f23230edf89",
+    "tvg_name": "Moview Thriller",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx012/720p-d/index.m3u8"
+  },
+  {
+    "name": "Deen Bangla tv",
+    "tvg_id": "38112d11-852c-4505-a2e5-56390144f8cd",
+    "tvg_name": "Deen Bangla tv",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8"
+  },
+  {
+    "name": "Doyel TV",
+    "tvg_id": "27d789bf-998a-4625-9144-4763c54d1c5a",
+    "tvg_name": "Doyel TV",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8"
+  },
+  {
+    "name": "M3U world 4k",
+    "tvg_id": "441d757f-2640-4945-a9b4-7b6bd9d08ef8",
+    "tvg_name": "M3U world 4k",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://app.viloud.tv/hls/channel/sep/4e733b46f7a87f5dbf47d2962557ac04/high.m3u8"
+  },
+  {
+    "name": "Madani",
+    "tvg_id": "d9d89727-9f6b-40c7-9552-16e0a856c755",
+    "tvg_name": "Madani",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://streaming.madanichannel.tv/static/streaming-playlists/hls/d3e49b76-ac06-4689-a641-9200445b647f/3.m3u8"
+  },
+  {
+    "name": "Matribhumi",
+    "tvg_id": "125ba4fd-05d9-424a-a66a-7e79e036d531",
+    "tvg_name": "Matribhumi",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "http://live.playmax.live/matribhumi/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Probashi news",
+    "tvg_id": "52f1596c-ab2b-471a-a8de-7caf9d91476b",
+    "tvg_name": "Probashi news",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://chlivemta1.akamaized.net/hls/live/2008145/mta1/playlist_audioara.m3u8"
+  },
+  {
+    "name": "Chennel One",
+    "tvg_id": "88223d96-9175-4d04-8c2f-b4a9947775fc",
+    "tvg_name": "Chennel One",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/channel1bd.stream/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "ATN bangla",
+    "tvg_id": "8aa91716-af7e-4e8f-9a09-4b3275b36f76",
+    "tvg_name": "ATN bangla",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/atnbanglauk-off.stream/playlist.m3u8"
+  },
+  {
+    "name": "Gazi",
+    "tvg_id": "b8f54e8b-e65f-4ecc-bbfb-a538e3344891",
+    "tvg_name": "Gazi",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8"
+  },
+  {
+    "name": "Peace TV Bangla",
+    "tvg_id": "93ec19a0-4ddc-4db7-9cf9-6095acb843a9",
+    "tvg_name": "Peace TV Bangla",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8"
+  },
+  {
+    "name": "B4U KADAK",
+    "tvg_id": "3ce9933d-636c-4df8-8e82-23ccc073fd1d",
+    "tvg_name": "B4U KADAK",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://streams.tangotv.in/B4UKADAK/ORIGIN/index.m3u8"
+  },
+  {
+    "name": "Color Rishtey",
+    "tvg_id": "0d154be6-5fbb-4432-8fd2-eb1778028f80",
+    "tvg_name": "Color Rishtey",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/chunklist_b464000.m3u8"
+  },
+  {
+    "name": "Colors",
+    "tvg_id": "919d97ef-ab8b-4952-abbb-8cdfdf14dcdd",
+    "tvg_name": "Colors",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsaudev.smil/chunklist_b896000.m3u8"
+  },
+  {
+    "name": "E24",
+    "tvg_id": "625a788b-afb3-40d6-817a-9325f633fa3e",
+    "tvg_name": "E24",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://amg13643-amg13643c2-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13643-amg13643c2-amgplt0016/cb573d1e786c648f99d43e60cef24682847b3dcb0e6c886470af4a9765d97800dbe8ae84ae5b910c4c9e1fc061017d360439cd1dd56c49c1da63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53cb017c593f88f258af724cc59e0a957f39e8fc8b307b24455a9c5a43e6a64cb7a9b70f47db6ba9e7011e902711fa83439fd501e9d3dd0a834b8074f416c99ba482d2158ae4295293738aa19d71581fbba43bf9eb5cb8dd96683d99622034713f8482a08e85b81b253938d9ecc2be1f947b77420df30513b301934ec647e2d00438d5806ddac39fd7434a38e4e052772eb3ecaf84b95a5b07c8cad08b8c2006fcd21c794cc827be484f69c0ad9b46c4ab11e763e59c1320c76fe0e80b6b5d2ad21586ad00f604d9cef5d7194a4f6805384b3cc89540d433d474a4cf5c74121d04e5ad5cca82d649232261b2c00f845d4be29bbc8ad1586f9120030cbc29997a157cc0315b79e706f08e7339da7144d6637db3731db46fd0f46cf9aed0e0461cb0ddcc4db62fccbd18ddfb07e63c6e0d4ce3bc7c11150c4ed1e8671f39369616b39d99b7057c6a86c0c4f0c45c2f147946027eecccd330cade8e796755ab35016f7b171b937ea64ad712460d2b8953939b007a8109363ea4c01b58496782c7a18be4879212551e66576d8149bf78ed33c728a737250aebcc170fdf14/186/480x270_648000/index.m3u8"
+  },
+  {
+    "name": "Epic Crime",
+    "tvg_id": "ecfcfc07-5725-4eb3-901e-dabf1e597d98",
+    "tvg_name": "Epic Crime",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://cc-wsuyg2uxeak04.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/e2aef1f9-1f3c-41b2-ab45-5e98260f1e38/3.m3u8"
+  },
+  {
+    "name": "Epic Kids",
+    "tvg_id": "128cbe91-3a3d-4b19-9ac4-385037f78fc2",
+    "tvg_name": "Epic Kids",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/5b917f99-5911-407f-bb44-5d26848d665d/3.m3u8"
+  },
+  {
+    "name": "Epic Bharat",
+    "tvg_id": "d8d607d0-d7a4-4ca2-8e48-a3f02da03793",
+    "tvg_name": "Epic Bharat",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://fta.ektv.in/live/471/471_1.m3u8"
+  },
+  {
+    "name": "Epic Bharat Digital",
+    "tvg_id": "4c4cc84e-b8c6-40e4-8b39-ce94bcf3cdb4",
+    "tvg_name": "Epic Bharat Digital",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://dt4psgz92awc5.cloudfront.net/v1/manifest/071c0467fcd02420cdf0d8a1ca3524b96c27a151/naazara_tv/bde0a1b5-9f2f-4159-b3b8-d69b11c17c6d/1.m3u8"
+  },
+  {
+    "name": "Epic Music",
+    "tvg_id": "554ddba0-ac1b-481d-898e-2cc90e79592a",
+    "tvg_name": "Epic Music",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://fta.ektv.in/live/469/469_1.m3u8"
+  },
+  {
+    "name": "Epic Music Digital",
+    "tvg_id": "97c47252-dc64-4ff2-bcde-7e834596ebdb",
+    "tvg_name": "Epic Music Digital",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/f97f80f1-bc87-40c1-9fe2-03b8279d671a/1.m3u8"
+  },
+  {
+    "name": "Epic DIgita TV",
+    "tvg_id": "fd31f8f3-1163-4f46-822d-193fa3da7150",
+    "tvg_name": "Epic DIgita TV",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://d1fodel5fjpe8b.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-68r9vf9490xt2/2312676b-d6b8-4bb7-90de-c3cbe1a3dee8/1.m3u8"
+  },
+  {
+    "name": "Goldmines",
+    "tvg_id": "aa1a11c9-1b80-4516-80c6-aaa2577f1c29",
+    "tvg_name": "Goldmines",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8"
+  },
+  {
+    "name": "Goldmine Moview",
+    "tvg_id": "f0928e9b-2f30-4979-b26b-c55fec41c107",
+    "tvg_name": "Goldmine Moview",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
+  },
+  {
+    "name": "Greem Gold KIDS",
+    "tvg_id": "991883b8-9e3e-4956-a573-6e64261d6640",
+    "tvg_name": "Greem Gold KIDS",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://cc-szrmqvu8zkg16.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-szrmqvu8zkg16/5524fdbc-7f9d-4c49-b5f1-8a70bb71f299/1.m3u8"
+  },
+  {
+    "name": "Maha Max",
+    "tvg_id": "2842255d-b9a8-4133-8a3e-97887451de07",
+    "tvg_name": "Maha Max",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://mumbai-edge.smartplaytv.in/MahaMax/tracks-v1a1/mono.m3u8"
+  },
+  {
+    "name": "Zee Bangla HD",
+    "tvg_id": "966aef36-8f83-4be1-b90e-95c59ae35fc2",
+    "tvg_name": "Zee Bangla HD",
+    "tvg_logo": "",
+    "group_title": "Special",
+    "url": "https://fta.ektv.in/live/48/48_0.m3u8"
+  },  
+    {
       "id": "27b88c03-5af1-4b76-9942-b983b1404478",
       "name": "Colors Bangla Cenema",
       "url": "http://live.balajibroadband.com:3500/live/1657.m3u8",
