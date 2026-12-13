@@ -1,5 +1,229 @@
 {
   "channels": [
+      {
+    "name": "&Xplor HD",
+    "url": "http://vca.easy747.com/live/S3ZL55A/78CB59R/510293.m3u8",
+    "tvg_id": "b5fb589c-ed56-45f4-bc92-467d24ed6bb6",
+    "tvg_name": "&Xplor HD",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "& Picture",
+    "url": "http://atlanticflixtv.online/live/7346126/3LT51SV/1020163.m3u8",
+    "tvg_id": "cdd28746-4240-4513-a217-d10cf38a35f3",
+    "tvg_name": "& Picture",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "& TV",
+    "url": "http://tvoetv.space:8080/tvoetv/tracks-v1a1/mono.m3u8",
+    "tvg_id": "1fda95c7-f7f0-40f1-9af3-3867813a6a25",
+    "tvg_name": "& TV",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "24 Sports",
+    "url": "http://192.142.30.5/live/play/VTFONGIySXZOa2xXWVdGMGFrZElVeXRDWVU5elIxaElOVmRXVERKVWFuWTNZM05YTlRNM2FUa3dkejA9/809397",
+    "tvg_id": "b3d3c902-2252-4f49-b911-46968cb8430a",
+    "tvg_name": "24 Sports",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "4 Music",
+    "url": "https://musichls.persiana.live/hls/stream.m3u8",
+    "tvg_id": "48466317-51c4-48e2-80d5-da7ef96badbb",
+    "tvg_name": "4 Music",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "AMC Thrillers",
+    "url": "https://amc-rushbyamc-1-us.vizio.wurl.tv/4300.m3u8",
+    "tvg_id": "f4d4401f-7083-4e07-90aa-ecd5e846f8b9",
+    "tvg_name": "AMC Thrillers",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Movies Action",
+    "url": "https://shd-amg-fast.edgenextcdn.net/tx011/1080p-d/index.m3u8",
+    "tvg_id": "08e92dc8-556a-4ad5-9e1d-61b82b4d55a3",
+    "tvg_name": "Movies Action",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "MoviespheGold",
+    "url": "https://amg01438-ewscrippscompan-ionmystery-tablo-lhsvm.amagi.tv/ts-us-w2-n2/playlist/amg01438-ewscrippscompan-ionmystery-tablo/cb573d1e786c648f99d43e60cef2478263371fde1d6988693eb5518975d1073af8cd93a7f02f89634ce3468024426641393e814c806c07d9de63b820743c4b21fdcde00080dd0d0cb1df11292ca36265299a7369cc350f7bd2ec5a2f803ebe764c53db0863452783ba2bef291586d548947b378bbdae397b22070a805a5bfba040a0f7e1545bd968a7a1782e854c14b1d30090cb19b887ca589851927fa445c994f5da860dd4819064b456b33258157b2cccd334c5c858e5d9c36b6cce2770422cbd87c9e796dba8af3d217edcbda19d64f114c2882184733fc96ff22da503faa02e94c59b2a81beb2de382a511d0f73134284eda181fa7744d5dd55939bbc5006f7d21c794cc82dfc2b3d3183f4c41ac6ac7d2c1812f7d6384e42a5b54d9a96b3c989dae91bcc759a95b4f039339ba51da5cf87f5ba1495d91de0f9342501162765be93548ba2d15f3b63755de1343c7236b6c1828fd30f749f2e4b1aa053f47a375881005a27a501f0942974d2663e8c2f38f51863ce12b5f80de5b7d7e0313eb7f5ce56b03abce24481a042e146146d2f9fbe6c534c477890c9630e3b768a05d7d2c7f2620707cee5c2e9d3562a486d59024ca8eaf57f968b8f7e4b58911d7538244959c7508029eb3609332fcf1fc1a54621d6516f7eb0d553373f589fd2b48ff5b59c0ae50593a59a0a2e364a76b33477415dd2bb9e4cf33f31164950811d700389311820dea3c386c8d1392efdbc6ba3da7268ea35f86bce101955528e69706fe75c/117/1920x1080_5058864/index.m3u8",
+    "tvg_id": "f2c14633-8321-4717-94d3-decd9c64708f",
+    "tvg_name": "MoviespheGold",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "RANA Music",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacablemusic.stream/tracks-v1a1/mono.m3u8",
+    "tvg_id": "751d4837-7798-4b69-adb2-3f55ba748b59",
+    "tvg_name": "RANA Music",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "RANA Cable TV",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ranacabletv.stream/tracks-v1a1/mono.m3u8",
+    "tvg_id": "4060b6ae-c452-4f4d-a705-77dd734d76db",
+    "tvg_name": "RANA Cable TV",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Rang",
+    "url": "https://cdn.pishow.tv/ott/live/10017/10017_0.m3u8",
+    "tvg_id": "446aafed-5d40-4691-9b24-a1033849e6e0",
+    "tvg_name": "Rang",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Star Jalsha",
+    "url": "https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8",
+    "tvg_id": "ecf80448-8cba-4e17-bdc1-38b15b56a9b9",
+    "tvg_name": "Star Jalsha",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Sananda BD",
+    "url": "http://115.187.41.216:8080/hls/sanandatv/index.m3u8",
+    "tvg_id": "9faa6ea7-f39c-4460-940a-9e08b780be7b",
+    "tvg_name": "Sananda BD",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Sananda TV",
+    "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/sanandatv.stream/tracks-v1a1/mono.m3u8",
+    "tvg_id": "a4980fbf-17c4-403d-b694-8cfe0bed84df",
+    "tvg_name": "Sananda TV",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Snageet Bangla",
+    "url": "https://mumt05.tangotv.in/87NeALx2SANGEETBANGLA/tracks-v1a1/mono.m3u8",
+    "tvg_id": "38ba8823-5475-4c86-ba3e-1bbc973a6448",
+    "tvg_name": "Snageet Bangla",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Star Action",
+    "url": "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8",
+    "tvg_id": "fe9a4313-7b45-466f-8c98-e2e31d93f021",
+    "tvg_name": "Star Action",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "TV5 Monde",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/tv5_monde_720/index.m3u8",
+    "tvg_id": "df331c91-21b3-44b4-ad86-67690330c168",
+    "tvg_name": "TV5 Monde",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Uphar Abngla",
+    "url": "https://ranacable.duckdns.org/UpoharBangla/tracks-v1a1/index.m3u8",
+    "tvg_id": "1e0bfb76-7da0-48f9-b761-9bde19e8bd53",
+    "tvg_name": "Uphar Abngla",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "UtsavPlus.m3u8",
+    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8",
+    "tvg_id": "158a0ec7-a5d2-4b33-a0e3-bf9415f45838",
+    "tvg_name": "UtsavPlus.m3u8",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Zee Bangla",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8",
+    "tvg_id": "2c26388b-8d99-47aa-9d3a-75ef383a55d6",
+    "tvg_name": "Zee Bangla",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Zee Bangla Soner",
+    "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b896000.m3u8",
+    "tvg_id": "173ff557-4a84-445c-8c4c-cbb11a6567cf",
+    "tvg_name": "Zee Bangla Soner",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Zee Bangla Cenema",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u8",
+    "tvg_id": "18da3331-02da-4a44-ac66-6d0800fc7861",
+    "tvg_name": "Zee Bangla Cenema",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Fox Sports2",
+    "url": "http://190.61.101.11:7050/play/a08v/79653363.m3u8",
+    "tvg_id": "af952b03-2b06-4890-9585-2eeba6e2087e",
+    "tvg_name": "Fox Sports2",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Star Sports 1",
+    "url": "http://190.61.101.11:7050/play/a08v/79158665.m3u8",
+    "tvg_id": "bfe12149-0c87-4db6-b8f3-f43146ceb25f",
+    "tvg_name": "Star Sports 1",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Ten Cricket",
+    "url": "https://drk6xq0vhn.gpcdn.net/hls/ten_cricket_hd_720/index.m3u8",
+    "tvg_id": "b8131936-ba5c-4f89-bf6e-ba9dfb43961f",
+    "tvg_name": "Ten Cricket",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Ten Sports 480p",
+    "url": "https://live.msnetworks.net/ten-sports/480p.m3u8",
+    "tvg_id": "f9cf4ee2-d5b9-40e8-8aa4-6f20c24521af",
+    "tvg_name": "Ten Sports 480p",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Ten Sports 720P",
+    "url": "https://live.msnetworks.net/ten-sports/720p.m3u8",
+    "tvg_id": "5534d321-12bf-43d7-b0bb-653b8f5b7780",
+    "tvg_name": "Ten Sports 720P",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
+  {
+    "name": "Ten Sports",
+    "url": "https://live.incableinternet.com/ten-sports/720p.m3u8",
+    "tvg_id": "efc9938a-78cb-4493-80bd-10606a2aa9d3",
+    "tvg_name": "Ten Sports",
+    "tvg_logo": "",
+    "group_title": "Special"
+  },
     {
     "name": "Star Sports1 Hindi",
     "tvg_id": "0019d37b-e244-4c64-85da-cf0b817141ab",
