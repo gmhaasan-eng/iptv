@@ -1,13 +1,5 @@
 {
   "channels": [
-      {
-    "name": "&Xplor HD",
-    "url": "http://vca.easy747.com/live/S3ZL55A/78CB59R/510293.m3u8",
-    "tvg_id": "b5fb589c-ed56-45f4-bc92-467d24ed6bb6",
-    "tvg_name": "&Xplor HD",
-    "tvg_logo": "",
-    "group_title": "Special"
-  },
   {
     "name": "& Picture",
     "url": "http://atlanticflixtv.online/live/7346126/3LT51SV/1020163.m3u8",
@@ -21,14 +13,6 @@
     "url": "http://tvoetv.space:8080/tvoetv/tracks-v1a1/mono.m3u8",
     "tvg_id": "1fda95c7-f7f0-40f1-9af3-3867813a6a25",
     "tvg_name": "& TV",
-    "tvg_logo": "",
-    "group_title": "Special"
-  },
-  {
-    "name": "24 Sports",
-    "url": "http://192.142.30.5/live/play/VTFONGIySXZOa2xXWVdGMGFrZElVeXRDWVU5elIxaElOVmRXVERKVWFuWTNZM05YTlRNM2FUa3dkejA9/809397",
-    "tvg_id": "b3d3c902-2252-4f49-b911-46968cb8430a",
-    "tvg_name": "24 Sports",
     "tvg_logo": "",
     "group_title": "Special"
   },
@@ -145,14 +129,6 @@
     "group_title": "Special"
   },
   {
-    "name": "UtsavPlus.m3u8",
-    "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8",
-    "tvg_id": "158a0ec7-a5d2-4b33-a0e3-bf9415f45838",
-    "tvg_name": "UtsavPlus.m3u8",
-    "tvg_logo": "",
-    "group_title": "Special"
-  },
-  {
     "name": "Zee Bangla",
     "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/smil:zeebangla.smil/chunklist_b2628000.m3u8",
     "tvg_id": "2c26388b-8d99-47aa-9d3a-75ef383a55d6",
@@ -173,22 +149,6 @@
     "url": "https://drk6xq0vhn.gpcdn.net/hls/zee_bangla_cinema_e7kn3tv8qp5lx2z_720/index.m3u8",
     "tvg_id": "18da3331-02da-4a44-ac66-6d0800fc7861",
     "tvg_name": "Zee Bangla Cenema",
-    "tvg_logo": "",
-    "group_title": "Special"
-  },
-  {
-    "name": "Fox Sports2",
-    "url": "http://190.61.101.11:7050/play/a08v/79653363.m3u8",
-    "tvg_id": "af952b03-2b06-4890-9585-2eeba6e2087e",
-    "tvg_name": "Fox Sports2",
-    "tvg_logo": "",
-    "group_title": "Special"
-  },
-  {
-    "name": "Star Sports 1",
-    "url": "http://190.61.101.11:7050/play/a08v/79158665.m3u8",
-    "tvg_id": "bfe12149-0c87-4db6-b8f3-f43146ceb25f",
-    "tvg_name": "Star Sports 1",
     "tvg_logo": "",
     "group_title": "Special"
   },
@@ -634,7 +594,7 @@
     },
     {
       "id": "944706c8-1a47-42f4-9b51-6fa466b9cbeb",
-      "name": "Samay TV bd",
+      "name": "Somay TV bd",
       "url": "https://tvsen5.aynaott.com/somoytv/tracks-v1a1/mono.m3u8",
       "logo": "",
       "category": "Special",
