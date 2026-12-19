@@ -1,5 +1,251 @@
 {
   "channels": [
+   {
+      "name": "Probashi TV",
+      "url": "http://158.69.24.53:8080/probashi_tv/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Akash Ath",
+      "url": "https://cdn.pishow.tv/ott/live/969/master.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "ATN Bangla",
+      "url": "https://app.ncare.live/live-orgin/atnbanglauk-off.stream/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Doyel TV",
+      "url": "https://3d46w.doyeltv.com/memfs/aa3aa6f7-ec12-41a2-8183-a891e157bbf8.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Doom Music",
+      "url": "https://cdn.pishow.tv/ott/live/1456/master.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Desh Bideshe",
+      "url": "https://dbcanada.sonarbanglatv.com/deshebideshe/dbtv/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Ekushe TV bd",
+      "url": "https://ekusheyserver.com/etvlivesn.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Global TV",
+      "url": "https://mumbai-edge.smartplaytv.in/GlobeTV/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Matribhumi",
+      "url": "http://live.playmax.live/matribhumi/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Jonmobhumi tv",
+      "url": "https://jtvs.ncare.live/Gznr84Woj7UEye3OPVeWq2ForboWAgdV/jonmobhumitv.stream/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "ZB Curtoon",
+      "url": "https://server.zillarbarta.com/zbcatun/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "ZB Cenema",
+      "url": "https://server.zillarbarta.com/ZBCINEMA/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "ZB Music",
+      "url": "https://server.zillarbarta.com/zbmusic/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Zee 24 Ghanta",
+      "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-zee24ghantaa-xiaomi/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Amar Bangla",
+      "url": "https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI/amarbanglatv.stream/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "asian_tv",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/asian_tv.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "BTV CTG",
+      "url": "https://tvsen6.aynaott.com/TjGR1cgnhxfhxfgnfgnj/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Bangla Vision",
+      "url": "https://tvsen5.aynaott.com/tgUzrtunAFgd/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Desh TV",
+      "url": "http://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/deshtv.stream/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Ekattor TV ",
+      "url": "https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Iqra Bangla",
+      "url": "https://j6nfugukcl.gpcdn.net/tile_3/master.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "jamuna_tv",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/jamuna_tv.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "NTV ",
+      "url": "https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Somoy TV",
+      "url": "https://tvsen6.aynaott.com/4XcqdofghuAsdsdfS/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "RANA Cable Movie",
+      "url": "https://ranacable.duckdns.org/RanaMovie/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "SATV  ",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/satvoff5666.stream/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "T Sports",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "T Sports",
+      "url": "https://tvsen5.aynaott.com/TndtrtnuAfsdg/tracks-v1a1/mono.ts.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "BTV News",
+      "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_news/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Banglar Kantha",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/banglarkontho.stream/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Bijoy TV",
+      "url": "https://tvsen6.aynaott.com/N8XfbsdhsdhAD/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Baishakhi TV",
+      "url": "https://tvsen6.aynaott.com/AfafgAdoetRtWZM57/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Ekhon TV",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/globaltv.stream/tracks-v1a1/mono.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "News 21 Bangla",
+      "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Rupashi Bangla",
+      "url": "https://mumt05.tangotv.in/87NeALx2RUPASIBANGLA/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Sangshad Bangdesh",
+      "url": "https://bd-tv.sm-monirul-islam-rs.workers.dev/btv_shangshad/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "U Bangla",
+      "url": "https://stream.ottlive.co.in/ubangla/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Islam Channel Bangla",
+      "url": "https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/islamchbangla.stream/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Islam Channel",
+      "url": "https://live-islamtv-bangla.simplestreamcdn.com/out/v1/islamchannel/islamtv-bangla/hls-ts/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "mohona_tv",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/mohona_tv.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "TRAVELXP.HD.m3u8",
+      "url": "https://ziboplay.info/newr/TRAVELXP.HD.m3u8",
+      "logo": "",
+      "enabled": true
+    },    
     {
       "name": "Ekushey TV",
       "url": "http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8",
