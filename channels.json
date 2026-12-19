@@ -71,6 +71,12 @@
       "enabled": true
     },
     {
+      "name": "Machranga TV",
+      "url": "https://tvsen5.aynaott.com/maasrangatv/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
       "name": "Machranga TV HD",
       "url": "https://nkafmbewiff.gpcdn.net/tile_4/1080p.m3u8",
       "logo": "",
