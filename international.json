@@ -1,6 +1,12 @@
 {
   "channels": [
     {
+  "name": "India vs Sri Lanka (LiveXo)",
+  "category": "Sports",
+  "url": "https://www.livexo.fun/watch?from=event&eventId=%2222366%22",
+  "logo": ""
+    },
+    {
       "name": "Bahrain Sports 1",
       "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
       "logo": "https://s3.aynaott.com/storage/f55bea3263be1af187fe1122e4f44142",
