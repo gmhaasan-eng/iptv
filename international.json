@@ -1,10 +1,10 @@
 {
   "channels": [
     {
-  "name": "India vs Sri Lanka (LiveXo)",
-  "category": "Sports",
-  "url": "https://www.livexo.fun/assets/iptv.functions-CTXkiMX4.ts",
-  "logo": ""
+      "name": "Willow sports",
+      "url": "https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+      "logo": "",
+      "enabled": true
     },
     {
       "name": "Bahrain Sports 1",
