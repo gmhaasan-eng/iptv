@@ -384,11 +384,10 @@
       "category": "01 Bangladesh",
       "enabled": true
     },
-    {
+   {
       "name": "SRK TV",
-      "url": "https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/tracks-v1a1/mono.m3u8",
+      "url": "https://srktv.net/srktvhls/cdnlive_srktv_720/index.m3u8",
       "logo": "",
-      "category": "01 Bangladesh",
       "enabled": true
     },
     {
