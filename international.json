@@ -70,6 +70,12 @@
       "enabled": true
     },
     {
+      "name": "TLC",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
       "name": "beIN Sports English 2 (576p)",
       "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
       "logo": "https://i.imgur.com/dWNbCyx.png",
