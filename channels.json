@@ -573,13 +573,6 @@
       "enabled": true
     },
     {
-      "name": "Sony Aath",
-      "url": "http://27.124.71.27/Sony_Aath/tracks-v1a1/mono.m3u8",
-      "logo": "",
-      "category": "02 Indian Bangla",
-      "enabled": true
-    },
-    {
       "name": "Sananda TV",
       "url": "http://27.124.71.27/Zee_Bangla/tracks-v1a1/mono.m3u8",
       "logo": "",
