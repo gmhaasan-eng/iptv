@@ -8,6 +8,30 @@
       "enabled": true
     },
     {
+      "name": "Star Gold",
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C103/master.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Star Gold Select",
+      "url": "http://103.213.31.99/iptvlivestream/netSTARGOLDSELECTHD1500.stream/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Star Movie",
+      "url": "http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Star Sports 2",
+      "url": "http://maxotts.maxdigitaltv.com/x-media/C250/master.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
       "name": "beIN Sports English 1 (576p)",
       "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
       "logo": "https://i.imgur.com/uqVwDrB.png",
