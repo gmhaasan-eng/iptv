@@ -115,6 +115,48 @@
       "category": "Sports",
       "enabled": true
     },
+        {
+      "name": "Dhinchak",
+      "url": "https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Discovery CH",
+      "url": "http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "discovery_kids",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_kids.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "discovery_science ",
+      "url": "https://drk6xq0vhn.gpcdn.net/hls/discovery_science.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Discovery TURBO ",
+      "url": "https://tvsen3.aynaott.com/9tYGMmMS/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Disney ",
+      "url": "http://185.227.34.179:8080/disney-channel-hd/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Disney Jr",
+      "url": "http://88.212.15.50/live/test_disney_junior/playlist.m3u8",
+      "logo": "",
+      "enabled": true
+    },
     {
       "name": "DD Sports HD (1080p)",
       "url": "https://cdn.pishow.tv/ott/live/1161/master.m3u8",
