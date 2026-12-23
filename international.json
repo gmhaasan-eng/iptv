@@ -63,23 +63,9 @@
       "enabled": true
     },
     {
-      "name": "beIN Sports English 1 (576p)",
-      "url": "http://27.124.71.27/beIN_Sports_1/index.m3u8",
-      "logo": "https://i.imgur.com/uqVwDrB.png",
-      "category": "Sports",
-      "enabled": true
-    },
-    {
       "name": "TLC",
       "url": "https://drk6xq0vhn.gpcdn.net/hls/tlc_sd.m3u8",
       "logo": "",
-      "enabled": true
-    },
-    {
-      "name": "beIN Sports English 2 (576p)",
-      "url": "http://27.124.71.27/beIN_Sports_2/index.m3u8",
-      "logo": "https://i.imgur.com/dWNbCyx.png",
-      "category": "Sports",
       "enabled": true
     },
     {
@@ -87,6 +73,30 @@
       "url": "http://27.124.71.27/beIN_Sports_3/index.m3u8",
       "logo": "https://i.imgur.com/7bxQaJI.png",
       "category": "Sports",
+      "enabled": true
+    },
+        {
+      "name": "Star Movie",
+      "url": "http://ptuf.ridsys.in/riptv/live/STAR_MOVIES_HD/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Star movie Select",
+      "url": "https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "STar Action",
+      "url": "http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8",
+      "logo": "",
+      "enabled": true
+    },
+    {
+      "name": "Super Main",
+      "url": "https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8",
+      "logo": "",
       "enabled": true
     },
     {
